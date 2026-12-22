@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/astra/README.md
+/:
+  en: c5f773109c028891
+  zh: b19b07aefa470b1f
+/astra-capabilities-astra-harness-adds:
+  en: daf0af834bf29ac2
+  zh: d56fe56a5f280797
+/astra-capabilities-astra-harness-adds/summary:
+  en: a292bcf95fc11ae5
+  zh: 21f71cb1cda78c9e
+/astra-capabilities-astra-harness-adds/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/astra-capabilities-astra-harness-adds/packages:
+  en: d58098f2d4c81b32
+  zh: 8496d651eb1738da
+/astra-capabilities-astra-harness-adds/related-documentation:
+  en: 895a298b2e10986e
+  zh: 7c8fbba674c4e498
+/astra-capabilities-astra-harness-adds/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

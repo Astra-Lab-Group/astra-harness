@@ -1,0 +1,2194 @@
+# The composition a release is measured against.
+# Regenerate with baseline/capture.sh after a deliberate change to a profile,
+# and review the diff: a new row, a disabled row, or a version bump is the
+# whole point of this file.
+# profiles: verify (headless), verify-web (web + A2A), verify-official
+rows:
+  - profile: verify
+    id: tool-plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager/tools
+    version: in-tree
+  - profile: verify
+    id: plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager
+    version: in-tree
+  - profile: verify
+    id: timer
+    name: @deepseek-ai/cordis-plugin-timer
+    version: in-tree
+  - profile: verify
+    id: hmr
+    name: @deepseek-ai/dsh-hmr
+    version: in-tree
+  - profile: verify
+    id: llm
+    name: @deepseek-ai/dsh-llm
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: deepseek-llm-api-extensions
+    name: @deepseek-ai/dsh-deepseek-llm-api-extensions
+    version: in-tree
+  - profile: verify
+    id: session
+    name: astra-dsh-session
+    version: in-tree
+  - profile: verify
+    id: session-log-deepseek
+    name: @deepseek-ai/dsh-session-log-deepseek
+    version: in-tree
+  - profile: verify
+    id: typert
+    name: @deepseek-ai/dsh-typert-registry
+    version: in-tree
+  - profile: verify
+    id: typert-loader
+    name: @deepseek-ai/dsh-typert-loader
+    version: in-tree
+  - profile: verify
+    id: typert-gateway
+    name: @deepseek-ai/dsh-api-gateway
+    version: in-tree
+  - profile: verify
+    id: remote-access
+    name: @deepseek-ai/dsh-api-remote-access
+    version: in-tree
+  - profile: verify
+    id: session-title
+    name: @deepseek-ai/dsh-session-title
+    version: in-tree
+  - profile: verify
+    id: session-title-llm
+    name: @deepseek-ai/dsh-session-title-first-prompt-llm
+    version: in-tree
+  - profile: verify
+    id: user-questions
+    name: @deepseek-ai/dsh-user-questions
+    version: in-tree
+  - profile: verify
+    id: agent
+    name: @deepseek-ai/dsh-agent
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: plugin-package-inventory-deepseek
+    name: @deepseek-ai/dsh-plugin-package-inventory-deepseek
+    version: in-tree
+  - profile: verify
+    id: agent-default-model
+    name: @deepseek-ai/dsh-agent-default-model
+    version: in-tree
+  - profile: verify
+    id: jobs
+    name: @deepseek-ai/dsh-jobs-local
+    version: in-tree
+  - profile: verify
+    id: llm-retry
+    name: @deepseek-ai/dsh-llm-retry
+    version: in-tree
+  - profile: verify
+    id: config-editor
+    name: @deepseek-ai/dsh-config-editor
+    version: in-tree
+  - profile: verify
+    id: settings
+    name: @deepseek-ai/dsh-settings
+    version: in-tree
+  - profile: verify
+    id: authorization
+    name: @deepseek-ai/dsh-authorization
+    version: in-tree
+  - profile: verify
+    id: deepseek-account
+    name: @deepseek-ai/dsh-deepseek-account
+    version: in-tree
+  - profile: verify
+    id: credentials
+    name: astra-dsh-credentials-local
+    version: in-tree
+  - profile: verify
+    id: llm-pi-ai
+    name: @deepseek-ai/dsh-llm-pi-ai
+    version: in-tree
+  - profile: verify
+    id: session-persistence-jsonl
+    name: @deepseek-ai/dsh-session-persistence-jsonl
+    version: in-tree
+  - profile: verify
+    id: attachment-local
+    name: @deepseek-ai/dsh-attachment-local
+    version: in-tree
+  - profile: verify
+    id: session-query-sqlite
+    name: @deepseek-ai/dsh-session-query-sqlite
+    version: in-tree
+  - profile: verify
+    id: working-directory
+    name: @deepseek-ai/dsh-working-directory
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: tool-working-directory
+    name: @deepseek-ai/dsh-tool-working-directory
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: session-projection
+    name: @deepseek-ai/dsh-session-projection
+    version: in-tree
+  - profile: verify
+    id: storage
+    name: @deepseek-ai/dsh-storage
+    version: in-tree
+  - profile: verify
+    id: storage-json
+    name: @deepseek-ai/dsh-storage-json
+    version: in-tree
+  - profile: verify
+    id: storage-domain
+    name: @deepseek-ai/dsh-storage-domain
+    version: in-tree
+  - profile: verify
+    id: session-projection-cache
+    name: @deepseek-ai/dsh-session-projection-cache
+    version: in-tree
+  - profile: verify
+    id: otel
+    name: @deepseek-ai/dsh-otel
+    version: in-tree
+  - profile: verify
+    id: session-telemetry-otel
+    name: @deepseek-ai/dsh-session-telemetry-otel
+    version: in-tree
+  - profile: verify
+    id: subprocess
+    name: @deepseek-ai/dsh-subprocess-local
+    version: in-tree
+  - profile: verify
+    id: sandbox
+    name: @deepseek-ai/dsh-sandbox-local
+    version: in-tree
+  - profile: verify
+    id: sandbox-policy
+    name: @deepseek-ai/dsh-sandbox-policy
+    version: in-tree
+  - profile: verify
+    id: bash-sandbox
+    name: @deepseek-ai/dsh-bash-sandbox
+    version: in-tree
+  - profile: verify
+    id: pwsh-sandbox
+    name: @deepseek-ai/dsh-pwsh-sandbox
+    version: in-tree
+  - profile: verify
+    id: approval
+    name: @deepseek-ai/dsh-user-approval
+    version: in-tree
+  - profile: verify
+    id: permission
+    name: @deepseek-ai/dsh-permission-presets
+    version: in-tree
+  - profile: verify
+    id: shell-env
+    name: @deepseek-ai/dsh-shell-env
+    version: in-tree
+  - profile: verify
+    id: tool-bash
+    name: @deepseek-ai/dsh-tool-bash
+    version: in-tree
+  - profile: verify
+    id: tool-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh
+    version: in-tree
+  - profile: verify
+    id: tool-jobs
+    name: @deepseek-ai/dsh-tool-jobs
+    version: in-tree
+  - profile: verify
+    id: fs-observation-policy
+    name: @deepseek-ai/dsh-fs-observation-policy
+    version: in-tree
+  - profile: verify
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify
+    id: tool-fs-search
+    name: @deepseek-ai/dsh-tool-fs-search
+    version: in-tree
+  - profile: verify
+    id: agent-instructions
+    name: @deepseek-ai/dsh-agent-instructions
+    version: in-tree
+  - profile: verify
+    id: skill
+    name: @deepseek-ai/dsh-skill
+    version: in-tree
+  - profile: verify
+    id: skill-filesystem
+    name: @deepseek-ai/dsh-skill-filesystem
+    version: in-tree
+  - profile: verify
+    id: tool-skill
+    name: @deepseek-ai/dsh-tool-skill
+    version: in-tree
+  - profile: verify
+    id: commands
+    name: @deepseek-ai/dsh-commands
+    version: in-tree
+  - profile: verify
+    id: command-feedback
+    name: @deepseek-ai/dsh-command-feedback
+    version: in-tree
+  - profile: verify
+    id: goal
+    name: @deepseek-ai/dsh-goal
+    version: in-tree
+  - profile: verify
+    id: goal-round-driver
+    name: @deepseek-ai/dsh-goal-round-driver
+    version: in-tree
+  - profile: verify
+    id: command-goal
+    name: @deepseek-ai/dsh-command-goal
+    version: in-tree
+  - profile: verify
+    id: plan-mode
+    name: @deepseek-ai/dsh-plan-mode
+    version: in-tree
+  - profile: verify
+    id: token-meter
+    name: @deepseek-ai/dsh-token-meter
+    version: in-tree
+  - profile: verify
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify
+    id: subagent
+    name: @deepseek-ai/dsh-subagent
+    version: in-tree
+  - profile: verify
+    id: agent-team
+    name: @deepseek-ai/dsh-agent-team
+    version: in-tree
+  - profile: verify
+    id: tool-agent-team
+    name: @deepseek-ai/dsh-tool-agent-team
+    version: in-tree
+  - profile: verify
+    id: subagent-spawn-in-process
+    name: @deepseek-ai/dsh-subagent-spawn-in-process
+    version: in-tree
+  - profile: verify
+    id: subagent-fork-in-process
+    name: @deepseek-ai/dsh-subagent-fork-in-process
+    version: in-tree
+  - profile: verify
+    id: tool-subagent-control
+    name: @deepseek-ai/dsh-tool-subagent-control
+    version: in-tree
+  - profile: verify
+    id: tool-subagent
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify
+    id: tool-subagent-fork
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify
+    id: ptc-runtime
+    name: @deepseek-ai/dsh-ptc-runtime-node
+    version: in-tree
+  - profile: verify
+    id: workflow-ptc
+    name: @deepseek-ai/dsh-workflow-ptc
+    version: in-tree
+  - profile: verify
+    id: tool-workflow
+    name: @deepseek-ai/dsh-tool-workflow
+    version: in-tree
+  - profile: verify
+    id: timeout-policy
+    name: @deepseek-ai/dsh-tool-call-timeout-policy
+    version: in-tree
+  - profile: verify
+    id: spill-local
+    name: @deepseek-ai/dsh-spill-local
+    version: in-tree
+  - profile: verify
+    id: spill-policy
+    name: @deepseek-ai/dsh-spill-policy
+    version: in-tree
+  - profile: verify
+    id: session-checkpoint-policy
+    name: @deepseek-ai/dsh-session-checkpoint-policy
+    version: in-tree
+  - profile: verify
+    id: tool-result-pruner
+    name: @deepseek-ai/dsh-compaction-tool-result-pruner
+    version: in-tree
+  - profile: verify
+    id: image-offload
+    name: @deepseek-ai/dsh-compaction-image-offload
+    version: in-tree
+  - profile: verify
+    id: tool-todo
+    name: @deepseek-ai/dsh-tool-todo
+    version: in-tree
+  - profile: verify
+    id: tool-goal
+    name: @deepseek-ai/dsh-tool-goal
+    version: in-tree
+  - profile: verify
+    id: repeat-tool-reminder
+    name: @deepseek-ai/dsh-repeat-tool-reminder
+    version: in-tree
+  - profile: verify
+    id: web
+    name: @deepseek-ai/dsh-web
+    version: in-tree
+  - profile: verify
+    id: web-search-deepseek
+    name: @deepseek-ai/dsh-web-search-deepseek
+    version: in-tree
+  - profile: verify
+    id: web-deepseek-api
+    name: @deepseek-ai/dsh-web-deepseek-api
+    version: in-tree
+  - profile: verify
+    id: web-fetch-http
+    name: @deepseek-ai/dsh-web-fetch-http
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: tool-web
+    name: @deepseek-ai/dsh-tool-web
+    version: in-tree
+  - profile: verify
+    id: mcp-resources
+    name: @deepseek-ai/dsh-mcp-resources
+    version: in-tree
+  - profile: verify
+    id: tools
+    name: @deepseek-ai/dsh-tools
+    version: in-tree
+  - profile: verify
+    id: tool-executor-native
+    name: @deepseek-ai/dsh-tool-executor-native
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: tool-executor-ptc
+    name: @deepseek-ai/dsh-tool-executor-ptc
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: system-prompt
+    name: @deepseek-ai/dsh-system-prompt
+    version: in-tree
+  - profile: verify
+    id: agent-loop
+    name: @deepseek-ai/dsh-agent-loop
+    version: in-tree
+  - profile: verify
+    id: fs-sandbox
+    name: @deepseek-ai/dsh-fs-sandbox
+    version: in-tree
+  - profile: verify
+    id: llm-deepseek
+    name: @deepseek-ai/dsh-llm-deepseek-api-key
+    version: in-tree
+  - profile: verify
+    id: llm-deepseek-account
+    name: @deepseek-ai/dsh-llm-deepseek-account
+    version: in-tree
+  - profile: verify
+    id: headless-startup
+    name: @deepseek-ai/dsh-headless/startup
+    version: in-tree
+  - profile: verify
+    id: headless-runner
+    name: @deepseek-ai/dsh-headless
+    version: in-tree
+  - profile: verify
+    id: protocol-host
+    name: astra-dsh-protocol-host
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: compaction
+    name: astra-dsh-compaction
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: astra-sandbox
+    name: astra-dsh-sandbox/plugin
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: astra-memory
+    name: astra-dsh-memory
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: astra-approval
+    name: astra-dsh-approval
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: astra-constellation
+    name: astra-dsh-constellation
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: credentials-vault
+    name: astra-dsh-credentials-vault-entry
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: tool-session-query
+    name: @deepseek-ai/dsh-tool-session-query
+    version: 0.2.2-rc.3
+  - profile: verify
+    id: tool-session-rewind
+    name: astra-dsh-session/rewind
+    version: in-tree
+  - profile: verify
+    id: telegram
+    name: astra-dsh-messaging-telegram/plugin
+    version: 0.1.0
+  - profile: verify
+    id: matrix
+    name: astra-dsh-messaging-matrix/plugin
+    version: 0.1.0
+  - profile: verify
+    id: discord
+    name: astra-dsh-messaging-discord/plugin
+    version: 0.1.0
+  - profile: verify
+    id: qq
+    name: astra-dsh-messaging-qq/plugin
+    version: 0.1.0
+  - profile: verify-web
+    id: tool-plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager/tools
+    version: in-tree
+  - profile: verify-web
+    id: plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager
+    version: in-tree
+  - profile: verify-web
+    id: timer
+    name: @deepseek-ai/cordis-plugin-timer
+    version: in-tree
+  - profile: verify-web
+    id: hmr
+    name: @deepseek-ai/dsh-hmr
+    version: in-tree
+  - profile: verify-web
+    id: llm
+    name: @deepseek-ai/dsh-llm
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: deepseek-llm-api-extensions
+    name: @deepseek-ai/dsh-deepseek-llm-api-extensions
+    version: in-tree
+  - profile: verify-web
+    id: session
+    name: astra-dsh-session
+    version: in-tree
+  - profile: verify-web
+    id: session-log-deepseek
+    name: @deepseek-ai/dsh-session-log-deepseek
+    version: in-tree
+  - profile: verify-web
+    id: typert
+    name: @deepseek-ai/dsh-typert-registry
+    version: in-tree
+  - profile: verify-web
+    id: typert-loader
+    name: @deepseek-ai/dsh-typert-loader
+    version: in-tree
+  - profile: verify-web
+    id: typert-gateway
+    name: @deepseek-ai/dsh-api-gateway
+    version: in-tree
+  - profile: verify-web
+    id: remote-access
+    name: @deepseek-ai/dsh-api-remote-access
+    version: in-tree
+  - profile: verify-web
+    id: session-title
+    name: @deepseek-ai/dsh-session-title
+    version: in-tree
+  - profile: verify-web
+    id: session-title-llm
+    name: @deepseek-ai/dsh-session-title-first-prompt-llm
+    version: in-tree
+  - profile: verify-web
+    id: user-questions
+    name: @deepseek-ai/dsh-user-questions
+    version: in-tree
+  - profile: verify-web
+    id: agent
+    name: @deepseek-ai/dsh-agent
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: plugin-package-inventory-deepseek
+    name: @deepseek-ai/dsh-plugin-package-inventory-deepseek
+    version: in-tree
+  - profile: verify-web
+    id: agent-default-model
+    name: @deepseek-ai/dsh-agent-default-model
+    version: in-tree
+  - profile: verify-web
+    id: jobs
+    name: @deepseek-ai/dsh-jobs-local
+    version: in-tree
+  - profile: verify-web
+    id: llm-retry
+    name: @deepseek-ai/dsh-llm-retry
+    version: in-tree
+  - profile: verify-web
+    id: config-editor
+    name: @deepseek-ai/dsh-config-editor
+    version: in-tree
+  - profile: verify-web
+    id: settings
+    name: @deepseek-ai/dsh-settings
+    version: in-tree
+  - profile: verify-web
+    id: authorization
+    name: @deepseek-ai/dsh-authorization
+    version: in-tree
+  - profile: verify-web
+    id: deepseek-account
+    name: @deepseek-ai/dsh-deepseek-account
+    version: in-tree
+  - profile: verify-web
+    id: credentials
+    name: astra-dsh-credentials-local
+    version: in-tree
+  - profile: verify-web
+    id: llm-pi-ai
+    name: @deepseek-ai/dsh-llm-pi-ai
+    version: in-tree
+  - profile: verify-web
+    id: session-persistence-jsonl
+    name: @deepseek-ai/dsh-session-persistence-jsonl
+    version: in-tree
+  - profile: verify-web
+    id: attachment-local
+    name: @deepseek-ai/dsh-attachment-local
+    version: in-tree
+  - profile: verify-web
+    id: session-query-sqlite
+    name: @deepseek-ai/dsh-session-query-sqlite
+    version: in-tree
+  - profile: verify-web
+    id: working-directory
+    name: @deepseek-ai/dsh-working-directory
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: tool-working-directory
+    name: @deepseek-ai/dsh-tool-working-directory
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: session-projection
+    name: @deepseek-ai/dsh-session-projection
+    version: in-tree
+  - profile: verify-web
+    id: storage
+    name: @deepseek-ai/dsh-storage
+    version: in-tree
+  - profile: verify-web
+    id: storage-json
+    name: @deepseek-ai/dsh-storage-json
+    version: in-tree
+  - profile: verify-web
+    id: storage-domain
+    name: @deepseek-ai/dsh-storage-domain
+    version: in-tree
+  - profile: verify-web
+    id: session-projection-cache
+    name: @deepseek-ai/dsh-session-projection-cache
+    version: in-tree
+  - profile: verify-web
+    id: otel
+    name: @deepseek-ai/dsh-otel
+    version: in-tree
+  - profile: verify-web
+    id: session-telemetry-otel
+    name: @deepseek-ai/dsh-session-telemetry-otel
+    version: in-tree
+  - profile: verify-web
+    id: subprocess
+    name: @deepseek-ai/dsh-subprocess-local
+    version: in-tree
+  - profile: verify-web
+    id: sandbox
+    name: @deepseek-ai/dsh-sandbox-local
+    version: in-tree
+  - profile: verify-web
+    id: sandbox-policy
+    name: @deepseek-ai/dsh-sandbox-policy
+    version: in-tree
+  - profile: verify-web
+    id: bash-sandbox
+    name: @deepseek-ai/dsh-bash-sandbox
+    version: in-tree
+  - profile: verify-web
+    id: pwsh-sandbox
+    name: @deepseek-ai/dsh-pwsh-sandbox
+    version: in-tree
+  - profile: verify-web
+    id: approval
+    name: @deepseek-ai/dsh-user-approval
+    version: in-tree
+  - profile: verify-web
+    id: permission
+    name: @deepseek-ai/dsh-permission-presets
+    version: in-tree
+  - profile: verify-web
+    id: shell-env
+    name: @deepseek-ai/dsh-shell-env
+    version: in-tree
+  - profile: verify-web
+    id: tool-bash
+    name: @deepseek-ai/dsh-tool-bash
+    version: in-tree
+  - profile: verify-web
+    id: tool-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh
+    version: in-tree
+  - profile: verify-web
+    id: tool-jobs
+    name: @deepseek-ai/dsh-tool-jobs
+    version: in-tree
+  - profile: verify-web
+    id: fs-observation-policy
+    name: @deepseek-ai/dsh-fs-observation-policy
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs-search
+    name: @deepseek-ai/dsh-tool-fs-search
+    version: in-tree
+  - profile: verify-web
+    id: agent-instructions
+    name: @deepseek-ai/dsh-agent-instructions
+    version: in-tree
+  - profile: verify-web
+    id: skill
+    name: @deepseek-ai/dsh-skill
+    version: in-tree
+  - profile: verify-web
+    id: skill-filesystem
+    name: @deepseek-ai/dsh-skill-filesystem
+    version: in-tree
+  - profile: verify-web
+    id: tool-skill
+    name: @deepseek-ai/dsh-tool-skill
+    version: in-tree
+  - profile: verify-web
+    id: commands
+    name: @deepseek-ai/dsh-commands
+    version: in-tree
+  - profile: verify-web
+    id: command-feedback
+    name: @deepseek-ai/dsh-command-feedback
+    version: in-tree
+  - profile: verify-web
+    id: goal
+    name: @deepseek-ai/dsh-goal
+    version: in-tree
+  - profile: verify-web
+    id: goal-round-driver
+    name: @deepseek-ai/dsh-goal-round-driver
+    version: in-tree
+  - profile: verify-web
+    id: command-goal
+    name: @deepseek-ai/dsh-command-goal
+    version: in-tree
+  - profile: verify-web
+    id: plan-mode
+    name: @deepseek-ai/dsh-plan-mode
+    version: in-tree
+  - profile: verify-web
+    id: token-meter
+    name: @deepseek-ai/dsh-token-meter
+    version: in-tree
+  - profile: verify-web
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify-web
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify-web
+    id: subagent
+    name: @deepseek-ai/dsh-subagent
+    version: in-tree
+  - profile: verify-web
+    id: agent-team
+    name: @deepseek-ai/dsh-agent-team
+    version: in-tree
+  - profile: verify-web
+    id: tool-agent-team
+    name: @deepseek-ai/dsh-tool-agent-team
+    version: in-tree
+  - profile: verify-web
+    id: subagent-spawn-in-process
+    name: @deepseek-ai/dsh-subagent-spawn-in-process
+    version: in-tree
+  - profile: verify-web
+    id: subagent-fork-in-process
+    name: @deepseek-ai/dsh-subagent-fork-in-process
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-control
+    name: @deepseek-ai/dsh-tool-subagent-control
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-fork
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: ptc-runtime
+    name: @deepseek-ai/dsh-ptc-runtime-node
+    version: in-tree
+  - profile: verify-web
+    id: workflow-ptc
+    name: @deepseek-ai/dsh-workflow-ptc
+    version: in-tree
+  - profile: verify-web
+    id: tool-workflow
+    name: @deepseek-ai/dsh-tool-workflow
+    version: in-tree
+  - profile: verify-web
+    id: timeout-policy
+    name: @deepseek-ai/dsh-tool-call-timeout-policy
+    version: in-tree
+  - profile: verify-web
+    id: spill-local
+    name: @deepseek-ai/dsh-spill-local
+    version: in-tree
+  - profile: verify-web
+    id: spill-policy
+    name: @deepseek-ai/dsh-spill-policy
+    version: in-tree
+  - profile: verify-web
+    id: session-checkpoint-policy
+    name: @deepseek-ai/dsh-session-checkpoint-policy
+    version: in-tree
+  - profile: verify-web
+    id: tool-result-pruner
+    name: @deepseek-ai/dsh-compaction-tool-result-pruner
+    version: in-tree
+  - profile: verify-web
+    id: image-offload
+    name: @deepseek-ai/dsh-compaction-image-offload
+    version: in-tree
+  - profile: verify-web
+    id: tool-todo
+    name: @deepseek-ai/dsh-tool-todo
+    version: in-tree
+  - profile: verify-web
+    id: tool-goal
+    name: @deepseek-ai/dsh-tool-goal
+    version: in-tree
+  - profile: verify-web
+    id: repeat-tool-reminder
+    name: @deepseek-ai/dsh-repeat-tool-reminder
+    version: in-tree
+  - profile: verify-web
+    id: web
+    name: @deepseek-ai/dsh-web
+    version: in-tree
+  - profile: verify-web
+    id: web-search-deepseek
+    name: @deepseek-ai/dsh-web-search-deepseek
+    version: in-tree
+  - profile: verify-web
+    id: web-deepseek-api
+    name: @deepseek-ai/dsh-web-deepseek-api
+    version: in-tree
+  - profile: verify-web
+    id: web-fetch-http
+    name: @deepseek-ai/dsh-web-fetch-http
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: tool-web
+    name: @deepseek-ai/dsh-tool-web
+    version: in-tree
+  - profile: verify-web
+    id: mcp-resources
+    name: @deepseek-ai/dsh-mcp-resources
+    version: in-tree
+  - profile: verify-web
+    id: tools
+    name: @deepseek-ai/dsh-tools
+    version: in-tree
+  - profile: verify-web
+    id: tool-executor-native
+    name: @deepseek-ai/dsh-tool-executor-native
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: tool-executor-ptc
+    name: @deepseek-ai/dsh-tool-executor-ptc
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: system-prompt
+    name: @deepseek-ai/dsh-system-prompt
+    version: in-tree
+  - profile: verify-web
+    id: agent-loop
+    name: @deepseek-ai/dsh-agent-loop
+    version: in-tree
+  - profile: verify-web
+    id: fs-sandbox
+    name: @deepseek-ai/dsh-fs-sandbox
+    version: in-tree
+  - profile: verify-web
+    id: llm-deepseek
+    name: @deepseek-ai/dsh-llm-deepseek-api-key
+    version: in-tree
+  - profile: verify-web
+    id: llm-deepseek-account
+    name: @deepseek-ai/dsh-llm-deepseek-account
+    version: in-tree
+  - profile: verify-web
+    id: product-analytics
+    name: @deepseek-ai/dsh-client-product-analytics
+    version: in-tree
+  - profile: verify-web
+    id: subagent-model-selection-settings
+    name: @deepseek-ai/dsh-tool-subagent/model-selection-settings
+    version: in-tree
+  - profile: verify-web
+    id: message-feedback
+    name: @deepseek-ai/dsh-message-feedback
+    version: in-tree
+  - profile: verify-web
+    id: session-log-download
+    name: @deepseek-ai/dsh-session-log-export
+    version: in-tree
+  - profile: verify-web
+    id: open-in-app
+    name: @deepseek-ai/dsh-host-open-in-app
+    version: in-tree
+  - profile: verify-web
+    id: ui-file-actions
+    name: @deepseek-ai/dsh-client-ui-file-actions
+    version: in-tree
+  - profile: verify-web
+    id: ui-context-menu
+    name: @deepseek-ai/dsh-client-ui-context-menu
+    version: in-tree
+  - profile: verify-web
+    id: ui-open-in-app
+    name: @deepseek-ai/dsh-client-ui-open-in-app
+    version: in-tree
+  - profile: verify-web
+    id: workspace
+    name: @deepseek-ai/dsh-workspace
+    version: in-tree
+  - profile: verify-web
+    id: session-reference
+    name: @deepseek-ai/dsh-session-reference
+    version: in-tree
+  - profile: verify-web
+    id: file-reference-local
+    name: @deepseek-ai/dsh-file-reference-local
+    version: in-tree
+  - profile: verify-web
+    id: session-stats
+    name: @deepseek-ai/dsh-session-stats
+    version: in-tree
+  - profile: verify-web
+    id: session-turn-outline
+    name: @deepseek-ai/dsh-session-turn-outline
+    version: in-tree
+  - profile: verify-web
+    id: directory-picker
+    name: @deepseek-ai/dsh-host-directory-picker-auto
+    version: in-tree
+  - profile: verify-web
+    id: plugin-inventory
+    name: @deepseek-ai/dsh-host-plugin-inventory
+    version: in-tree
+  - profile: verify-web
+    id: session-controller
+    name: @deepseek-ai/dsh-api-session-controller
+    version: in-tree
+  - profile: verify-web
+    id: job-controller
+    name: @deepseek-ai/dsh-api-job-controller
+    version: in-tree
+  - profile: verify-web
+    id: terminal-controller
+    name: @deepseek-ai/dsh-api-terminal-controller
+    version: in-tree
+  - profile: verify-web
+    id: workspace-files
+    name: @deepseek-ai/dsh-api-workspace-files
+    version: in-tree
+  - profile: verify-web
+    id: schedule
+    name: @deepseek-ai/dsh-schedule
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-account
+    name: @deepseek-ai/dsh-client-ui-settings-account
+    version: in-tree
+  - profile: verify-web
+    id: ui-account-notifications
+    name: @deepseek-ai/dsh-client-ui-account-notifications
+    version: in-tree
+  - profile: verify-web
+    id: settings-controller
+    name: @deepseek-ai/dsh-api-settings-controller
+    version: in-tree
+  - profile: verify-web
+    id: mcp-manager
+    name: @deepseek-ai/dsh-mcp-manager
+    version: in-tree
+  - profile: verify-web
+    id: workspace-controller
+    name: @deepseek-ai/dsh-api-workspace-controller
+    version: in-tree
+  - profile: verify-web
+    id: cordis-host-runner
+    name: @deepseek-ai/dsh-cordis-host-runner
+    version: in-tree
+  - profile: verify-web
+    id: cordis-inspect-providers
+    name: @deepseek-ai/dsh-tool-cordis/host
+    version: in-tree
+  - profile: verify-web
+    id: web-startup
+    name: @deepseek-ai/dsh-web-app/startup
+    version: in-tree
+  - profile: verify-web
+    id: webserver
+    name: @deepseek-ai/dsh-host-webserver
+    version: in-tree
+  - profile: verify-web
+    id: web-runtime
+    name: @deepseek-ai/dsh-web-app
+    version: in-tree
+  - profile: verify-web
+    id: harness-dev-context
+    name: @deepseek-ai/dsh-harness-dev-context
+    version: in-tree
+  - profile: verify-web
+    id: client-hmr
+    name: @deepseek-ai/dsh-client-hmr
+    version: in-tree
+  - profile: verify-web
+    id: modules
+    name: @deepseek-ai/dsh-client-modules
+    version: in-tree
+  - profile: verify-web
+    id: connection
+    name: @deepseek-ai/dsh-client-connection
+    version: in-tree
+  - profile: verify-web
+    id: file-upload
+    name: @deepseek-ai/dsh-client-file-upload
+    version: in-tree
+  - profile: verify-web
+    id: api-remotes
+    name: @deepseek-ai/dsh-api-remotes
+    version: in-tree
+  - profile: verify-web
+    id: cordis-client-runner
+    name: @deepseek-ai/dsh-cordis-client-runner
+    version: in-tree
+  - profile: verify-web
+    id: ui-theme
+    name: @astra-lab-group/astra-dsh-ui-theme
+    version: in-tree
+  - profile: verify-web
+    id: locale
+    name: @deepseek-ai/dsh-client-locale
+    version: in-tree
+  - profile: verify-web
+    id: shortcuts
+    name: @deepseek-ai/dsh-client-shortcuts
+    version: in-tree
+  - profile: verify-web
+    id: ui-shortcuts
+    name: @deepseek-ai/dsh-client-ui-shortcuts
+    version: in-tree
+  - profile: verify-web
+    id: ui-layout
+    name: @deepseek-ai/dsh-client-ui-layout
+    version: in-tree
+  - profile: verify-web
+    id: ui-renderer
+    name: @deepseek-ai/dsh-client-ui-renderer
+    version: in-tree
+  - profile: verify-web
+    id: ui-session
+    name: @deepseek-ai/dsh-client-ui-session
+    version: in-tree
+  - profile: verify-web
+    id: resources
+    name: @deepseek-ai/dsh-client-resources
+    version: in-tree
+  - profile: verify-web
+    id: ui-sidebar
+    name: @deepseek-ai/dsh-client-ui-sidebar
+    version: in-tree
+  - profile: verify-web
+    id: ui-sidebar-right
+    name: @deepseek-ai/dsh-client-ui-sidebar-right
+    version: in-tree
+  - profile: verify-web
+    id: office-kit
+    name: @deepseek-ai/dsh-office-kit
+    version: in-tree
+  - profile: verify-web
+    id: workspace-dependencies
+    name: @deepseek-ai/dsh-tool-workspace-dependencies
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: skill-office
+    name: @deepseek-ai/dsh-skill-office
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: ui-sidebar-documentpreview
+    name: @deepseek-ai/dsh-client-ui-sidebar-documentpreview
+    version: in-tree
+  - profile: verify-web
+    id: ui-sidebar-browser
+    name: @deepseek-ai/dsh-client-ui-sidebar-browser
+    version: in-tree
+  - profile: verify-web
+    id: ui-sidebar-terminal
+    name: @deepseek-ai/dsh-client-ui-sidebar-terminal
+    version: in-tree
+  - profile: verify-web
+    id: ui-sidebar-files
+    name: @deepseek-ai/dsh-client-ui-sidebar-files
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings
+    name: @deepseek-ai/dsh-client-ui-settings
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-general
+    name: @deepseek-ai/dsh-client-ui-settings-general
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-models
+    name: @deepseek-ai/dsh-client-ui-settings-models
+    version: in-tree
+  - profile: verify-web
+    id: ui-plugin-manager
+    name: @deepseek-ai/dsh-client-ui-plugin-manager
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-plugin-inventory
+    name: @deepseek-ai/dsh-client-ui-settings-plugin-inventory
+    version: in-tree
+  - profile: verify-web
+    id: ui-conversation
+    name: @deepseek-ai/dsh-client-ui-conversation
+    version: in-tree
+  - profile: verify-web
+    id: ui-approval
+    name: @deepseek-ai/dsh-client-ui-approval
+    version: in-tree
+  - profile: verify-web
+    id: message-quotes
+    name: @deepseek-ai/dsh-message-quotes
+    version: in-tree
+  - profile: verify-web
+    id: ui-chat
+    name: @deepseek-ai/dsh-client-ui-chat
+    version: in-tree
+  - profile: verify-web
+    id: ui-brand-official
+    name: @deepseek-ai/dsh-client-ui-brand-official
+    version: in-tree
+  - profile: verify-web
+    id: ui-attachment
+    name: @deepseek-ai/dsh-client-ui-attachment
+    version: in-tree
+  - profile: verify-web
+    id: ui-file-drag
+    name: @deepseek-ai/dsh-client-ui-file-drag
+    version: in-tree
+  - profile: verify-web
+    id: ui-tool
+    name: @deepseek-ai/dsh-client-ui-tool
+    version: in-tree
+  - profile: verify-web
+    id: ui-cordis
+    name: @deepseek-ai/dsh-client-ui-cordis
+    version: in-tree
+  - profile: verify-web
+    id: deliverable-file-references
+    name: @deepseek-ai/dsh-deliverable-file-references
+    version: in-tree
+  - profile: verify-web
+    id: ui-deliverables
+    name: @deepseek-ai/dsh-client-ui-deliverables
+    version: in-tree
+  - profile: verify-web
+    id: workspace-changes
+    name: @deepseek-ai/dsh-workspace-changes
+    version: in-tree
+  - profile: verify-web
+    id: ui-workspace
+    name: @deepseek-ai/dsh-client-ui-workspace
+    version: in-tree
+  - profile: verify-web
+    id: ui-workflow-run
+    name: @deepseek-ai/dsh-client-ui-workflow-run
+    version: in-tree
+  - profile: verify-web
+    id: ui-input-trigger
+    name: @deepseek-ai/dsh-client-ui-input-trigger
+    version: in-tree
+  - profile: verify-web
+    id: ui-commands
+    name: @deepseek-ai/dsh-client-ui-commands
+    version: in-tree
+  - profile: verify-web
+    id: ui-skill
+    name: @deepseek-ai/dsh-client-ui-skill
+    version: in-tree
+  - profile: verify-web
+    id: ui-agent-team
+    name: @deepseek-ai/dsh-client-ui-agent-team
+    version: in-tree
+  - profile: verify-web
+    id: ui-subagent
+    name: @deepseek-ai/dsh-client-ui-subagent
+    version: in-tree
+  - profile: verify-web
+    id: ui-reference
+    name: @deepseek-ai/dsh-client-ui-reference
+    version: in-tree
+  - profile: verify-web
+    id: ui-secret-mask
+    name: @deepseek-ai/dsh-client-ui-secret-mask
+    version: in-tree
+  - profile: verify-web
+    id: ui-jobs
+    name: @deepseek-ai/dsh-client-ui-jobs
+    version: in-tree
+  - profile: verify-web
+    id: ui-schedule
+    name: @deepseek-ai/dsh-client-ui-schedule
+    version: in-tree
+  - profile: verify-web
+    id: ui-goal
+    name: @deepseek-ai/dsh-client-ui-goal
+    version: in-tree
+  - profile: verify-web
+    id: ui-message-feedback
+    name: @deepseek-ai/dsh-client-ui-message-feedback
+    version: in-tree
+  - profile: verify-web
+    id: ui-model-selection
+    name: @deepseek-ai/dsh-client-ui-model-selection
+    version: in-tree
+  - profile: verify-web
+    id: ui-permission
+    name: @deepseek-ai/dsh-client-ui-permission-presets
+    version: in-tree
+  - profile: verify-web
+    id: ui-agent-preset
+    name: @deepseek-ai/dsh-client-ui-agent-preset
+    version: in-tree
+  - profile: verify-web
+    id: entry-customization
+    name: @deepseek-ai/dsh-client-ui-entry-customization
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-session-log
+    name: @deepseek-ai/dsh-client-ui-settings-session-log
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-plugins
+    name: @deepseek-ai/dsh-client-ui-settings-plugins
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-shell
+    name: @deepseek-ai/dsh-client-ui-settings-shell
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-agent-loop
+    name: @deepseek-ai/dsh-client-ui-settings-agent-loop
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-subagent
+    name: @deepseek-ai/dsh-client-ui-settings-subagent
+    version: in-tree
+  - profile: verify-web
+    id: ui-settings-web-search
+    name: @deepseek-ai/dsh-client-ui-settings-web-search
+    version: in-tree
+  - profile: verify-web
+    id: ui-plan
+    name: @deepseek-ai/dsh-client-ui-plan
+    version: in-tree
+  - profile: verify-web
+    id: ui-user-questions
+    name: @deepseek-ai/dsh-client-ui-user-questions
+    version: in-tree
+  - profile: verify-web
+    id: ui-trajectory
+    name: @deepseek-ai/dsh-client-ui-trajectory
+    version: in-tree
+  - profile: verify-web
+    id: agent-preset-registry
+    name: @deepseek-ai/dsh-agent-preset-registry
+    version: in-tree
+  - profile: verify-web
+    id: preset-standard
+    name: @deepseek-ai/dsh-agent-preset
+    version: in-tree
+  - profile: verify-web
+    id: persona
+    name: @deepseek-ai/dsh-persona
+    version: in-tree
+  - profile: verify-web
+    id: agent-instructions
+    name: @deepseek-ai/dsh-agent-instructions
+    version: in-tree
+  - profile: verify-web
+    id: time-context
+    name: @deepseek-ai/dsh-time-context
+    version: in-tree
+  - profile: verify-web
+    id: tool-bash
+    name: @deepseek-ai/dsh-tool-bash
+    version: in-tree
+  - profile: verify-web
+    id: tool-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs-search
+    name: @deepseek-ai/dsh-tool-fs-search
+    version: in-tree
+  - profile: verify-web
+    id: tool-jobs
+    name: @deepseek-ai/dsh-tool-jobs
+    version: in-tree
+  - profile: verify-web
+    id: tool-schedule
+    name: @deepseek-ai/dsh-tool-schedule
+    version: in-tree
+  - profile: verify-web
+    id: skill-filesystem
+    name: @deepseek-ai/dsh-skill-filesystem
+    version: in-tree
+  - profile: verify-web
+    id: tool-skill
+    name: @deepseek-ai/dsh-tool-skill
+    version: in-tree
+  - profile: verify-web
+    id: command-goal
+    name: @deepseek-ai/dsh-command-goal
+    version: in-tree
+  - profile: verify-web
+    id: tool-goal
+    name: @deepseek-ai/dsh-tool-goal
+    version: in-tree
+  - profile: verify-web
+    id: planning
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: plan-mode
+    name: @deepseek-ai/dsh-plan-mode
+    version: in-tree
+  - profile: verify-web
+    id: compaction
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify-web
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify-web
+    id: tool-result-pruner
+    name: @deepseek-ai/dsh-compaction-tool-result-pruner
+    version: in-tree
+  - profile: verify-web
+    id: delegation
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-control
+    name: @deepseek-ai/dsh-tool-subagent-control
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-fork
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: workflow-ptc
+    name: @deepseek-ai/dsh-workflow-ptc
+    version: in-tree
+  - profile: verify-web
+    id: tool-workflow
+    name: @deepseek-ai/dsh-tool-workflow
+    version: in-tree
+  - profile: verify-web
+    id: tool-ask-user
+    name: @deepseek-ai/dsh-tool-ask-user
+    version: in-tree
+  - profile: verify-web
+    id: tool-todo
+    name: @deepseek-ai/dsh-tool-todo
+    version: in-tree
+  - profile: verify-web
+    id: tool-web
+    name: @deepseek-ai/dsh-tool-web
+    version: in-tree
+  - profile: verify-web
+    id: present
+    name: @deepseek-ai/dsh-tool-present
+    version: in-tree
+  - profile: verify-web
+    id: tool-office
+    name: @deepseek-ai/dsh-tool-office
+    version: in-tree
+  - profile: verify-web
+    id: tool-plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager/tools
+    version: in-tree
+  - profile: verify-web
+    id: tool-plugin-market
+    name: @deepseek-ai/dsh-plugin-market/tools
+    version: in-tree
+  - profile: verify-web
+    id: preset-ptc
+    name: @deepseek-ai/dsh-agent-preset
+    version: in-tree
+  - profile: verify-web
+    id: persona
+    name: @deepseek-ai/dsh-persona
+    version: in-tree
+  - profile: verify-web
+    id: agent-instructions
+    name: @deepseek-ai/dsh-agent-instructions
+    version: in-tree
+  - profile: verify-web
+    id: time-context
+    name: @deepseek-ai/dsh-time-context
+    version: in-tree
+  - profile: verify-web
+    id: tool-bash
+    name: @deepseek-ai/dsh-tool-bash
+    version: in-tree
+  - profile: verify-web
+    id: tool-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs-search
+    name: @deepseek-ai/dsh-tool-fs-search
+    version: in-tree
+  - profile: verify-web
+    id: tool-jobs
+    name: @deepseek-ai/dsh-tool-jobs
+    version: in-tree
+  - profile: verify-web
+    id: tool-schedule
+    name: @deepseek-ai/dsh-tool-schedule
+    version: in-tree
+  - profile: verify-web
+    id: skill-filesystem
+    name: @deepseek-ai/dsh-skill-filesystem
+    version: in-tree
+  - profile: verify-web
+    id: tool-skill
+    name: @deepseek-ai/dsh-tool-skill
+    version: in-tree
+  - profile: verify-web
+    id: command-goal
+    name: @deepseek-ai/dsh-command-goal
+    version: in-tree
+  - profile: verify-web
+    id: tool-goal
+    name: @deepseek-ai/dsh-tool-goal
+    version: in-tree
+  - profile: verify-web
+    id: planning
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: plan-mode
+    name: @deepseek-ai/dsh-plan-mode
+    version: in-tree
+  - profile: verify-web
+    id: compaction
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify-web
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify-web
+    id: tool-result-pruner
+    name: @deepseek-ai/dsh-compaction-tool-result-pruner
+    version: in-tree
+  - profile: verify-web
+    id: delegation
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-control
+    name: @deepseek-ai/dsh-tool-subagent-control
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-fork
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: workflow-ptc
+    name: @deepseek-ai/dsh-workflow-ptc
+    version: in-tree
+  - profile: verify-web
+    id: tool-workflow
+    name: @deepseek-ai/dsh-tool-workflow
+    version: in-tree
+  - profile: verify-web
+    id: tool-ask-user
+    name: @deepseek-ai/dsh-tool-ask-user
+    version: in-tree
+  - profile: verify-web
+    id: tool-todo
+    name: @deepseek-ai/dsh-tool-todo
+    version: in-tree
+  - profile: verify-web
+    id: tool-web
+    name: @deepseek-ai/dsh-tool-web
+    version: in-tree
+  - profile: verify-web
+    id: tool-executor-ptc
+    name: @deepseek-ai/dsh-tool-executor-ptc
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: present
+    name: @deepseek-ai/dsh-tool-present
+    version: in-tree
+  - profile: verify-web
+    id: tool-office
+    name: @deepseek-ai/dsh-tool-office
+    version: in-tree
+  - profile: verify-web
+    id: tool-plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager/tools
+    version: in-tree
+  - profile: verify-web
+    id: tool-plugin-market
+    name: @deepseek-ai/dsh-plugin-market/tools
+    version: in-tree
+  - profile: verify-web
+    id: preset-minimal
+    name: @deepseek-ai/dsh-agent-preset
+    version: in-tree
+  - profile: verify-web
+    id: persona
+    name: @deepseek-ai/dsh-persona
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify-web
+    id: compaction
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify-web
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify-web
+    id: persistent-shell
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: pty
+    name: @deepseek-ai/dsh-terminal
+    version: in-tree
+  - profile: verify-web
+    id: terminal-bash
+    name: @deepseek-ai/dsh-terminal-bash
+    version: in-tree
+  - profile: verify-web
+    id: persistent-bash
+    name: @deepseek-ai/dsh-tool-bash-persistent
+    version: in-tree
+  - profile: verify-web
+    id: terminal-pwsh
+    name: @deepseek-ai/dsh-terminal-bash
+    version: in-tree
+  - profile: verify-web
+    id: persistent-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh-persistent
+    version: in-tree
+  - profile: verify-web
+    id: preset-cordis
+    name: @deepseek-ai/dsh-agent-preset
+    version: in-tree
+  - profile: verify-web
+    id: persona
+    name: @deepseek-ai/dsh-persona
+    version: in-tree
+  - profile: verify-web
+    id: agent-instructions
+    name: @deepseek-ai/dsh-agent-instructions
+    version: in-tree
+  - profile: verify-web
+    id: time-context
+    name: @deepseek-ai/dsh-time-context
+    version: in-tree
+  - profile: verify-web
+    id: tool-bash
+    name: @deepseek-ai/dsh-tool-bash
+    version: in-tree
+  - profile: verify-web
+    id: tool-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify-web
+    id: tool-fs-search
+    name: @deepseek-ai/dsh-tool-fs-search
+    version: in-tree
+  - profile: verify-web
+    id: tool-jobs
+    name: @deepseek-ai/dsh-tool-jobs
+    version: in-tree
+  - profile: verify-web
+    id: tool-schedule
+    name: @deepseek-ai/dsh-tool-schedule
+    version: in-tree
+  - profile: verify-web
+    id: command-goal
+    name: @deepseek-ai/dsh-command-goal
+    version: in-tree
+  - profile: verify-web
+    id: tool-goal
+    name: @deepseek-ai/dsh-tool-goal
+    version: in-tree
+  - profile: verify-web
+    id: planning
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: plan-mode
+    name: @deepseek-ai/dsh-plan-mode
+    version: in-tree
+  - profile: verify-web
+    id: compaction
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify-web
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify-web
+    id: tool-result-pruner
+    name: @deepseek-ai/dsh-compaction-tool-result-pruner
+    version: in-tree
+  - profile: verify-web
+    id: delegation
+    name: cordis:group
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-control
+    name: @deepseek-ai/dsh-tool-subagent-control
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: tool-subagent-fork
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-web
+    id: workflow-ptc
+    name: @deepseek-ai/dsh-workflow-ptc
+    version: in-tree
+  - profile: verify-web
+    id: tool-workflow
+    name: @deepseek-ai/dsh-tool-workflow
+    version: in-tree
+  - profile: verify-web
+    id: tool-ask-user
+    name: @deepseek-ai/dsh-tool-ask-user
+    version: in-tree
+  - profile: verify-web
+    id: tool-todo
+    name: @deepseek-ai/dsh-tool-todo
+    version: in-tree
+  - profile: verify-web
+    id: tool-web
+    name: @deepseek-ai/dsh-tool-web
+    version: in-tree
+  - profile: verify-web
+    id: tool-cordis
+    name: @deepseek-ai/dsh-tool-cordis
+    version: in-tree
+  - profile: verify-web
+    id: skill-filesystem
+    name: @deepseek-ai/dsh-skill-filesystem
+    version: in-tree
+  - profile: verify-web
+    id: tool-skill
+    name: @deepseek-ai/dsh-tool-skill
+    version: in-tree
+  - profile: verify-web
+    id: present
+    name: @deepseek-ai/dsh-tool-present
+    version: in-tree
+  - profile: verify-web
+    id: tool-plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager/tools
+    version: in-tree
+  - profile: verify-web
+    id: tool-plugin-market
+    name: @deepseek-ai/dsh-plugin-market/tools
+    version: in-tree
+  - profile: verify-web
+    id: protocol-host
+    name: astra-dsh-protocol-host
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: compaction
+    name: astra-dsh-compaction
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: astra-sandbox
+    name: astra-dsh-sandbox/plugin
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: astra-memory
+    name: astra-dsh-memory
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: astra-approval
+    name: astra-dsh-approval
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: astra-constellation
+    name: astra-dsh-constellation
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: credentials-vault
+    name: astra-dsh-credentials-vault-entry
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: a2a
+    name: astra-dsh-a2a
+    version: in-tree
+  - profile: verify-web
+    id: tool-session-query
+    name: @deepseek-ai/dsh-tool-session-query
+    version: 0.2.2-rc.3
+  - profile: verify-web
+    id: tool-session-rewind
+    name: astra-dsh-session/rewind
+    version: in-tree
+  - profile: verify-web
+    id: astra-access-gate
+    name: astra-dsh-access-gate
+    version: in-tree
+  - profile: verify-web
+    id: telegram
+    name: astra-dsh-messaging-telegram/plugin
+    version: 0.1.0
+  - profile: verify-web
+    id: matrix
+    name: astra-dsh-messaging-matrix/plugin
+    version: 0.1.0
+  - profile: verify-web
+    id: discord
+    name: astra-dsh-messaging-discord/plugin
+    version: 0.1.0
+  - profile: verify-web
+    id: qq
+    name: astra-dsh-messaging-qq/plugin
+    version: 0.1.0
+  - profile: verify-official
+    id: tool-plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager/tools
+    version: in-tree
+  - profile: verify-official
+    id: plugin-manager
+    name: @deepseek-ai/dsh-plugin-manager
+    version: in-tree
+  - profile: verify-official
+    id: timer
+    name: @deepseek-ai/cordis-plugin-timer
+    version: in-tree
+  - profile: verify-official
+    id: hmr
+    name: @deepseek-ai/dsh-hmr
+    version: in-tree
+  - profile: verify-official
+    id: llm
+    name: @deepseek-ai/dsh-llm
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: deepseek-llm-api-extensions
+    name: @deepseek-ai/dsh-deepseek-llm-api-extensions
+    version: in-tree
+  - profile: verify-official
+    id: session
+    name: astra-dsh-session
+    version: in-tree
+  - profile: verify-official
+    id: session-log-deepseek
+    name: @deepseek-ai/dsh-session-log-deepseek
+    version: in-tree
+  - profile: verify-official
+    id: typert
+    name: @deepseek-ai/dsh-typert-registry
+    version: in-tree
+  - profile: verify-official
+    id: typert-loader
+    name: @deepseek-ai/dsh-typert-loader
+    version: in-tree
+  - profile: verify-official
+    id: typert-gateway
+    name: @deepseek-ai/dsh-api-gateway
+    version: in-tree
+  - profile: verify-official
+    id: remote-access
+    name: @deepseek-ai/dsh-api-remote-access
+    version: in-tree
+  - profile: verify-official
+    id: session-title
+    name: @deepseek-ai/dsh-session-title
+    version: in-tree
+  - profile: verify-official
+    id: session-title-llm
+    name: @deepseek-ai/dsh-session-title-first-prompt-llm
+    version: in-tree
+  - profile: verify-official
+    id: user-questions
+    name: @deepseek-ai/dsh-user-questions
+    version: in-tree
+  - profile: verify-official
+    id: agent
+    name: @deepseek-ai/dsh-agent
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: plugin-package-inventory-deepseek
+    name: @deepseek-ai/dsh-plugin-package-inventory-deepseek
+    version: in-tree
+  - profile: verify-official
+    id: agent-default-model
+    name: @deepseek-ai/dsh-agent-default-model
+    version: in-tree
+  - profile: verify-official
+    id: jobs
+    name: @deepseek-ai/dsh-jobs-local
+    version: in-tree
+  - profile: verify-official
+    id: llm-retry
+    name: @deepseek-ai/dsh-llm-retry
+    version: in-tree
+  - profile: verify-official
+    id: config-editor
+    name: @deepseek-ai/dsh-config-editor
+    version: in-tree
+  - profile: verify-official
+    id: settings
+    name: @deepseek-ai/dsh-settings
+    version: in-tree
+  - profile: verify-official
+    id: authorization
+    name: @deepseek-ai/dsh-authorization
+    version: in-tree
+  - profile: verify-official
+    id: deepseek-account
+    name: @deepseek-ai/dsh-deepseek-account
+    version: in-tree
+  - profile: verify-official
+    id: credentials
+    name: astra-dsh-credentials-local
+    version: in-tree
+  - profile: verify-official
+    id: llm-pi-ai
+    name: @deepseek-ai/dsh-llm-pi-ai
+    version: in-tree
+  - profile: verify-official
+    id: session-persistence-jsonl
+    name: @deepseek-ai/dsh-session-persistence-jsonl
+    version: in-tree
+  - profile: verify-official
+    id: attachment-local
+    name: @deepseek-ai/dsh-attachment-local
+    version: in-tree
+  - profile: verify-official
+    id: session-query-sqlite
+    name: @deepseek-ai/dsh-session-query-sqlite
+    version: in-tree
+  - profile: verify-official
+    id: working-directory
+    name: @deepseek-ai/dsh-working-directory
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: tool-working-directory
+    name: @deepseek-ai/dsh-tool-working-directory
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: session-projection
+    name: @deepseek-ai/dsh-session-projection
+    version: in-tree
+  - profile: verify-official
+    id: storage
+    name: @deepseek-ai/dsh-storage
+    version: in-tree
+  - profile: verify-official
+    id: storage-json
+    name: @deepseek-ai/dsh-storage-json
+    version: in-tree
+  - profile: verify-official
+    id: storage-domain
+    name: @deepseek-ai/dsh-storage-domain
+    version: in-tree
+  - profile: verify-official
+    id: session-projection-cache
+    name: @deepseek-ai/dsh-session-projection-cache
+    version: in-tree
+  - profile: verify-official
+    id: otel
+    name: @deepseek-ai/dsh-otel
+    version: in-tree
+  - profile: verify-official
+    id: session-telemetry-otel
+    name: @deepseek-ai/dsh-session-telemetry-otel
+    version: in-tree
+  - profile: verify-official
+    id: subprocess
+    name: @deepseek-ai/dsh-subprocess-local
+    version: in-tree
+  - profile: verify-official
+    id: sandbox
+    name: @deepseek-ai/dsh-sandbox-local
+    version: in-tree
+  - profile: verify-official
+    id: sandbox-policy
+    name: @deepseek-ai/dsh-sandbox-policy
+    version: in-tree
+  - profile: verify-official
+    id: bash-sandbox
+    name: @deepseek-ai/dsh-bash-sandbox
+    version: in-tree
+  - profile: verify-official
+    id: pwsh-sandbox
+    name: @deepseek-ai/dsh-pwsh-sandbox
+    version: in-tree
+  - profile: verify-official
+    id: approval
+    name: @deepseek-ai/dsh-user-approval
+    version: in-tree
+  - profile: verify-official
+    id: permission
+    name: @deepseek-ai/dsh-permission-presets
+    version: in-tree
+  - profile: verify-official
+    id: shell-env
+    name: @deepseek-ai/dsh-shell-env
+    version: in-tree
+  - profile: verify-official
+    id: tool-bash
+    name: @deepseek-ai/dsh-tool-bash
+    version: in-tree
+  - profile: verify-official
+    id: tool-pwsh
+    name: @deepseek-ai/dsh-tool-pwsh
+    version: in-tree
+  - profile: verify-official
+    id: tool-jobs
+    name: @deepseek-ai/dsh-tool-jobs
+    version: in-tree
+  - profile: verify-official
+    id: fs-observation-policy
+    name: @deepseek-ai/dsh-fs-observation-policy
+    version: in-tree
+  - profile: verify-official
+    id: tool-fs
+    name: @deepseek-ai/dsh-tool-fs
+    version: in-tree
+  - profile: verify-official
+    id: tool-fs-search
+    name: @deepseek-ai/dsh-tool-fs-search
+    version: in-tree
+  - profile: verify-official
+    id: agent-instructions
+    name: @deepseek-ai/dsh-agent-instructions
+    version: in-tree
+  - profile: verify-official
+    id: skill
+    name: @deepseek-ai/dsh-skill
+    version: in-tree
+  - profile: verify-official
+    id: skill-filesystem
+    name: @deepseek-ai/dsh-skill-filesystem
+    version: in-tree
+  - profile: verify-official
+    id: tool-skill
+    name: @deepseek-ai/dsh-tool-skill
+    version: in-tree
+  - profile: verify-official
+    id: commands
+    name: @deepseek-ai/dsh-commands
+    version: in-tree
+  - profile: verify-official
+    id: command-feedback
+    name: @deepseek-ai/dsh-command-feedback
+    version: in-tree
+  - profile: verify-official
+    id: goal
+    name: @deepseek-ai/dsh-goal
+    version: in-tree
+  - profile: verify-official
+    id: goal-round-driver
+    name: @deepseek-ai/dsh-goal-round-driver
+    version: in-tree
+  - profile: verify-official
+    id: command-goal
+    name: @deepseek-ai/dsh-command-goal
+    version: in-tree
+  - profile: verify-official
+    id: plan-mode
+    name: @deepseek-ai/dsh-plan-mode
+    version: in-tree
+  - profile: verify-official
+    id: token-meter
+    name: @deepseek-ai/dsh-token-meter
+    version: in-tree
+  - profile: verify-official
+    id: compaction-basic
+    name: @deepseek-ai/dsh-compaction-basic
+    version: in-tree
+  - profile: verify-official
+    id: command-compact
+    name: @deepseek-ai/dsh-command-compact
+    version: in-tree
+  - profile: verify-official
+    id: subagent
+    name: @deepseek-ai/dsh-subagent
+    version: in-tree
+  - profile: verify-official
+    id: agent-team
+    name: @deepseek-ai/dsh-agent-team
+    version: in-tree
+  - profile: verify-official
+    id: tool-agent-team
+    name: @deepseek-ai/dsh-tool-agent-team
+    version: in-tree
+  - profile: verify-official
+    id: subagent-spawn-in-process
+    name: @deepseek-ai/dsh-subagent-spawn-in-process
+    version: in-tree
+  - profile: verify-official
+    id: subagent-fork-in-process
+    name: @deepseek-ai/dsh-subagent-fork-in-process
+    version: in-tree
+  - profile: verify-official
+    id: tool-subagent-control
+    name: @deepseek-ai/dsh-tool-subagent-control
+    version: in-tree
+  - profile: verify-official
+    id: tool-subagent
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-official
+    id: tool-subagent-fork
+    name: @deepseek-ai/dsh-tool-subagent
+    version: in-tree
+  - profile: verify-official
+    id: ptc-runtime
+    name: @deepseek-ai/dsh-ptc-runtime-node
+    version: in-tree
+  - profile: verify-official
+    id: workflow-ptc
+    name: @deepseek-ai/dsh-workflow-ptc
+    version: in-tree
+  - profile: verify-official
+    id: tool-workflow
+    name: @deepseek-ai/dsh-tool-workflow
+    version: in-tree
+  - profile: verify-official
+    id: timeout-policy
+    name: @deepseek-ai/dsh-tool-call-timeout-policy
+    version: in-tree
+  - profile: verify-official
+    id: spill-local
+    name: @deepseek-ai/dsh-spill-local
+    version: in-tree
+  - profile: verify-official
+    id: spill-policy
+    name: @deepseek-ai/dsh-spill-policy
+    version: in-tree
+  - profile: verify-official
+    id: session-checkpoint-policy
+    name: @deepseek-ai/dsh-session-checkpoint-policy
+    version: in-tree
+  - profile: verify-official
+    id: tool-result-pruner
+    name: @deepseek-ai/dsh-compaction-tool-result-pruner
+    version: in-tree
+  - profile: verify-official
+    id: image-offload
+    name: @deepseek-ai/dsh-compaction-image-offload
+    version: in-tree
+  - profile: verify-official
+    id: tool-todo
+    name: @deepseek-ai/dsh-tool-todo
+    version: in-tree
+  - profile: verify-official
+    id: tool-goal
+    name: @deepseek-ai/dsh-tool-goal
+    version: in-tree
+  - profile: verify-official
+    id: repeat-tool-reminder
+    name: @deepseek-ai/dsh-repeat-tool-reminder
+    version: in-tree
+  - profile: verify-official
+    id: web
+    name: @deepseek-ai/dsh-web
+    version: in-tree
+  - profile: verify-official
+    id: web-search-deepseek
+    name: @deepseek-ai/dsh-web-search-deepseek
+    version: in-tree
+  - profile: verify-official
+    id: web-deepseek-api
+    name: @deepseek-ai/dsh-web-deepseek-api
+    version: in-tree
+  - profile: verify-official
+    id: web-fetch-http
+    name: @deepseek-ai/dsh-web-fetch-http
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: tool-web
+    name: @deepseek-ai/dsh-tool-web
+    version: in-tree
+  - profile: verify-official
+    id: mcp-resources
+    name: @deepseek-ai/dsh-mcp-resources
+    version: in-tree
+  - profile: verify-official
+    id: tools
+    name: @deepseek-ai/dsh-tools
+    version: in-tree
+  - profile: verify-official
+    id: tool-executor-native
+    name: @deepseek-ai/dsh-tool-executor-native
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: tool-executor-ptc
+    name: @deepseek-ai/dsh-tool-executor-ptc
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: system-prompt
+    name: @deepseek-ai/dsh-system-prompt
+    version: in-tree
+  - profile: verify-official
+    id: agent-loop
+    name: @deepseek-ai/dsh-agent-loop
+    version: in-tree
+  - profile: verify-official
+    id: fs-sandbox
+    name: @deepseek-ai/dsh-fs-sandbox
+    version: in-tree
+  - profile: verify-official
+    id: llm-deepseek
+    name: @deepseek-ai/dsh-llm-deepseek-api-key
+    version: in-tree
+  - profile: verify-official
+    id: llm-deepseek-account
+    name: @deepseek-ai/dsh-llm-deepseek-account
+    version: in-tree
+  - profile: verify-official
+    id: headless-startup
+    name: @deepseek-ai/dsh-headless/startup
+    version: in-tree
+  - profile: verify-official
+    id: headless-runner
+    name: @deepseek-ai/dsh-headless
+    version: in-tree
+  - profile: verify-official
+    id: protocol-host
+    name: astra-dsh-protocol-host
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: astra-memory
+    name: astra-dsh-memory
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: astra-approval
+    name: astra-dsh-approval
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: astra-constellation
+    name: astra-dsh-constellation
+    version: 0.2.2-rc.3
+  - profile: verify-official
+    id: telegram
+    name: astra-dsh-messaging-telegram/plugin
+    version: 0.1.0
+  - profile: verify-official
+    id: matrix
+    name: astra-dsh-messaging-matrix/plugin
+    version: 0.1.0
+  - profile: verify-official
+    id: discord
+    name: astra-dsh-messaging-discord/plugin
+    version: 0.1.0
+  - profile: verify-official
+    id: qq
+    name: astra-dsh-messaging-qq/plugin
+    version: 0.1.0

@@ -1,0 +1,24 @@
+{
+  "name": "dsh-profile-verify",
+  "private": true,
+  "dependencies": {
+    "astra-dsh-approval": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-approval",
+    "astra-dsh-compaction": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-compaction",
+    "astra-dsh-constellation": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-constellation",
+    "astra-dsh-memory": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-memory",
+    "astra-dsh-messaging-discord": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-messaging-discord",
+    "astra-dsh-messaging-matrix": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-messaging-matrix",
+    "astra-dsh-messaging-qq": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-messaging-qq",
+    "astra-dsh-messaging-telegram": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-messaging-telegram",
+    "astra-dsh-protocol-host": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-protocol-host",
+    "astra-dsh-sandbox": "link:/home/alrcatraz/Projects/dsh-projects/astra-dsh-sandbox"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-headless"
+      ]
+    }
+  }
+}

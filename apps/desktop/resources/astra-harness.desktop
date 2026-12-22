@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Astra Harness
+GenericName=Agent Harness
+Comment=Run and orchestrate agents
+Exec=/opt/astra-harness/astra-harness %U
+Icon=/opt/astra-harness/resources/icon.png
+Terminal=false
+Categories=Development;
+StartupWMClass=astra-harness

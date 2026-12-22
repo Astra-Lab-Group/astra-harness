@@ -1,0 +1,56 @@
+{
+  "name": "astra-harness",
+  "description": "Astra Harness composition: the distribution's plugins mounted over the upstream bundles",
+  "version": "0.1.0-alpha.2",
+  "type": "module",
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Astra-Lab-Group/astra-harness.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Astra-Lab-Group/astra-harness/issues"
+  },
+  "homepage": "https://github.com/Astra-Lab-Group/astra-harness#readme",
+  "dependencies": {
+    "@astra-lab-group/astra-dsh-a2a": "0.1.0-alpha.2",
+    "astra-dsh-access": "0.1.0-alpha.2",
+    "@astra-lab-group/astra-dsh-acp": "0.1.0-alpha.3",
+    "@astra-lab-group/astra-dsh-approval": "0.1.0-alpha.2",
+    "@astra-lab-group/astra-dsh-compaction": "0.1.0-alpha.3",
+    "@astra-lab-group/astra-dsh-constellation": "0.1.0-alpha.3",
+    "@astra-lab-group/astra-dsh-memory": "0.1.0-alpha.2",
+    "@astra-lab-group/astra-dsh-protocol-host": "0.1.0-alpha.2",
+    "@astra-lab-group/astra-dsh-sandbox": "0.1.0-alpha.2",
+    "astra-dsh-session": "0.1.0-alpha.7",
+    "@astra-lab-group/astra-norma-dsh": "^0.1.0",
+    "@deepseek-ai/dsh-mcp-client": "workspace:*",
+    "@deepseek-ai/dsh-mcp-manager": "workspace:*",
+    "@deepseek-ai/dsh-schedule": "workspace:*",
+    "@deepseek-ai/dsh-tool-session-query": "workspace:*"
+  },
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

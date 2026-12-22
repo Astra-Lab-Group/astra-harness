@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/astra/README.md
+/:
+  en: 2da1f72a209c1d49
+  zh: 94caa061d77765e0
+/astra-harness:
+  en: 833d2e4620ccff77
+  zh: 7165328930cceb28
+/astra-harness/summary:
+  en: e25ef2ecdbdca6c2
+  zh: 9b660c0482fa2ab2
+/astra-harness/table-of-contents:
+  en: 9be40445baed505c
+  zh: 028464df31ae6ffd
+/astra-harness/use-this-package:
+  en: c8475232267ea18e
+  zh: 9c727c5601273650
+/astra-harness/use-this-package/what-this-bundle-adds:
+  en: 73464597942d09b1
+  zh: 8455e9903eb78f2f
+/astra-harness/use-this-package/network-facing-rows-are-off-by-default:
+  en: ec3369099d1c24bf
+  zh: 4ace26da61f7ed7f
+/astra-harness/understand-the-implementation:
+  en: ee4615a04fa6503d
+  zh: ee2c5fb2204a43cf
+/astra-harness/understand-the-implementation/why-the-middle-layer-exists:
+  en: 8f7486b7fe78b8a5
+  zh: a6e58b513df5d4f1
+/astra-harness/dev-note:
+  en: 8c439e518f54c233
+  zh: 1dc8164557dafb14
+/astra-harness/model-experience:
+  en: 2110aff380f0877a
+  zh: f156a66a7812e2df
+/astra-harness/model-experience/kv-cache-effect:
+  en: b4101ea99e11cbeb
+  zh: a12a158f68204ac5
+/astra-harness/known-limitations-and-deferred-work:
+  en: a1781a88f49d518f
+  zh: e5f24d87b3974df6

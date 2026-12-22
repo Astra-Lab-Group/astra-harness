@@ -1,0 +1,134 @@
+# The ah-verify baseline: the upstream base bundle plus every distribution
+# plugin that already exposes a cordis entry. Adapters that still need an entry
+# (messaging, keepass backend, sandbox) join in a later pass, so each addition
+# is measured on its own.
+
+# The lossy upstream backend and our provider both answer `ctx.compaction`;
+# exactly one may be mounted.
+- id: compaction-basic
+  disabled: true
+
+# The chain answers `ctx.credentials`; the shipped local-only provider is the
+# same service name, so it steps aside. No vault is configured here: the entry
+# then behaves exactly like the local provider, which keeps the baseline
+# runnable without a store.
+- id: credentials
+  disabled: true
+
+# Our sandbox provider answers `ctx.sandbox`; the shipped local provider is the
+# same service name, so it steps aside.
+- id: sandbox
+  disabled: true
+
+# The baseline runs against the fleet gateway, so the shipped direct route is
+# switched off rather than left to fail on a missing key.
+- id: llm-deepseek
+  disabled: true
+
+- id: agent-default-model
+  config:
+    provider: aigate
+    model: auto/coding
+
+- insert:
+    - id: protocol-host
+      name: astra-dsh-protocol-host
+      config:
+        file: /home/alrcatraz/.dsh-verify/protocol-host-mappings.json
+
+    - id: compaction
+      name: astra-dsh-compaction
+
+    - id: astra-sandbox
+      name: astra-dsh-sandbox/plugin
+      config:
+        socketMask: true
+
+    - id: astra-memory
+      name: astra-dsh-memory
+
+    - id: astra-approval
+      name: astra-dsh-approval
+
+    - id: astra-constellation
+      name: astra-dsh-constellation
+      config:
+        path: /home/alrcatraz/Projects/astra/astralab-constellation-registry/registry.yaml
+
+    - id: credentials-vault
+      name: astra-dsh-credentials-vault-entry
+      config:
+        local:
+          path: .credentials.yaml
+          dshHome: !!js process.env.DSH_HOME
+
+    - id: a2a
+      name: astra-dsh-a2a
+      config:
+        inboundKey: !!js process.env.A2A_INBOUND_KEY ?? ''
+        agentName: ah-verify-web
+        advertiseUrl: http://127.0.0.1:3100
+
+    # Chat adapters mount only when their platform credential exists: a bot
+    # without a token must not start, and the baseline must stay runnable on a
+    # machine that has none.
+    - id: tool-session-query
+      name: '@deepseek-ai/dsh-tool-session-query'
+
+    - id: tool-session-rewind
+      name: 'astra-dsh-session/rewind'
+
+    - id: astra-access-gate
+      name: astra-dsh-access-gate
+
+    - id: telegram
+      name: astra-dsh-messaging-telegram/plugin
+      disabled: !!js process.env.TELEGRAM_BOT_TOKEN === undefined
+      config:
+        token: !!js process.env.TELEGRAM_BOT_TOKEN ?? ''
+        allowlist: !!js (process.env.TELEGRAM_ALLOWLIST ?? '').split(',').filter(Boolean)
+        cursorFile: /home/alrcatraz/.dsh-verify/cursors/telegram.json
+        idleMs: 1000
+
+    - id: matrix
+      name: astra-dsh-messaging-matrix/plugin
+      disabled: !!js process.env.MATRIX_ACCESS_TOKEN === undefined
+      config:
+        homeserverUrl: !!js process.env.MATRIX_HOMESERVER_URL ?? ''
+        accessToken: !!js process.env.MATRIX_ACCESS_TOKEN ?? ''
+        userId: !!js process.env.MATRIX_USER_ID ?? ''
+        allowlist: !!js (process.env.MATRIX_ALLOWLIST ?? '').split(',').filter(Boolean)
+        cursorFile: /home/alrcatraz/.dsh-verify/cursors/matrix.json
+        idleMs: 1000
+
+    - id: discord
+      name: astra-dsh-messaging-discord/plugin
+      disabled: !!js process.env.DISCORD_BOT_TOKEN === undefined
+      config:
+        token: !!js process.env.DISCORD_BOT_TOKEN ?? ''
+        allowlist: !!js (process.env.DISCORD_ALLOWLIST ?? '').split(',').filter(Boolean)
+        cursorFile: /home/alrcatraz/.dsh-verify/cursors/discord.json
+        intervalMs: 1000
+
+    - id: qq
+      name: astra-dsh-messaging-qq/plugin
+      disabled: !!js process.env.QQ_BOT_APP_ID === undefined
+      config:
+        appId: !!js process.env.QQ_BOT_APP_ID ?? ''
+        clientSecret: !!js process.env.QQ_BOT_CLIENT_SECRET ?? ''
+        allowlist: !!js (process.env.QQ_ALLOWLIST ?? '').split(',').filter(Boolean)
+        cursorFile: /home/alrcatraz/.dsh-verify/cursors/qq.json
+        intervalMs: 1000
+
+# The one-shot needs a real route: a hand-declared provider over the fleet
+# gateway, key read from the environment at request time.
+- id: llm-pi-ai
+  config:
+    providers:
+      aigate:
+        displayName: Fleet gateway
+        apiKeyEnv: AIGATE_EXECUTOR_KEY
+        api: openai-completions
+        baseURL: !!js process.env.AIGATE_BASE_URL
+        models:
+          - id: auto/coding

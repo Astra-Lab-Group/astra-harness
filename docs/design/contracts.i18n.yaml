@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for contracts.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/contracts.md
+/compatibility-contracts:
+  en: c591c51f51128227
+  zh: 03b05932d1af9b62
+/compatibility-contracts/contract-classes:
+  en: 5bf9a2f1ee4b31df
+  zh: 4dbb5f7d2b9c77b2
+/compatibility-contracts/two-contract-owners:
+  en: 38e6865f2ac518be
+  zh: 544d69d5873e9a1e
+/compatibility-contracts/rules:
+  en: 6624eae5b8f19ef5
+  zh: 19e2e56569346749
+/compatibility-contracts/change-procedure:
+  en: 6e20410a533a92e3
+  zh: 32239bf0a566ffc8
+/compatibility-contracts/inventory:
+  en: 975539506130ca12
+  zh: 6710e476c230ab4e

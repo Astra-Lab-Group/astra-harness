@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write python/README.md
+/astra-harness-python-sdk:
+  en: 2aca6e5b2b4f7354
+  zh: 7f0d3df5d61e6c13
+/astra-harness-python-sdk/packages:
+  en: 485e9978ed4f6dee
+  zh: fccda14b1b84cecf
+/astra-harness-python-sdk/behavior:
+  en: ccb264c8850ae568
+  zh: 2580e6d587193bb0
+/astra-harness-python-sdk/contributor-workflows:
+  en: 292b8aab762f515a
+  zh: 93da3d5c6af97d70

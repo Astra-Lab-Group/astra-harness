@@ -1,0 +1,112 @@
+# Bilingual-pair consistency record for desktop-connections.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/desktop-connections.md
+/desktop-connection-management:
+  en: 1ad44ecc7dcddb7d
+  zh: def883e79a833d13
+/desktop-connection-management/1-problem-and-boundary:
+  en: 19ab2736565e0188
+  zh: c7af712d213eab94
+/desktop-connection-management/2-one-structural-constraint:
+  en: 0d9be48164f8d2e0
+  zh: 1dd980fc3b7427de
+/desktop-connection-management/3-storage:
+  en: 0fa3a199d62a4a25
+  zh: 9a598606c42d7c39
+/desktop-connection-management/3-storage/3-1-ownership:
+  en: be0e00c37169550d
+  zh: 503d7136eb1b8a41
+/desktop-connection-management/3-storage/3-2-location:
+  en: 731c97f75cddc132
+  zh: d9df965376ca4cf6
+/desktop-connection-management/3-storage/3-3-shape:
+  en: 8e436e223446e8d3
+  zh: db6e0b6007a34ce3
+/desktop-connection-management/3-storage/3-4-fields:
+  en: 7135053357cf1163
+  zh: a5cb7cb9223a10ea
+/desktop-connection-management/3-storage/3-5-no-identity-field:
+  en: 60b0c687a337a7b0
+  zh: ae51dbd5fed88164
+/desktop-connection-management/3-storage/3-6-no-stored-secrets:
+  en: c07bff7a75257c9f
+  zh: 89b047f70bf160da
+/desktop-connection-management/4-resolution-and-switching-contract:
+  en: d20d8d18a1302db1
+  zh: 60809e41374bfc52
+/desktop-connection-management/4-resolution-and-switching-contract/4-1-startup-resolution:
+  en: 4e244b808e899d65
+  zh: e17ee5308e75425f
+/desktop-connection-management/4-resolution-and-switching-contract/4-2-action-contract:
+  en: 2145289bd0689049
+  zh: f8f131d174e42a64
+/desktop-connection-management/4-resolution-and-switching-contract/4-3-one-definition-two-mount-points:
+  en: aea207875e0de225
+  zh: fe8c2879a091fd8b
+/desktop-connection-management/4-resolution-and-switching-contract/4-4-writes-go-through-one-module:
+  en: 14f13197b32ab5d8
+  zh: 61859c7e3456636f
+/desktop-connection-management/5-interface-contract:
+  en: 6781c16ee17967cd
+  zh: 15a6fb2400d3f826
+/desktop-connection-management/5-interface-contract/5-1-entry-point:
+  en: ec63c139034c4426
+  zh: f5909756bfe576f5
+/desktop-connection-management/5-interface-contract/5-2-what-the-list-shows:
+  en: c65a0a11dd7e5ee1
+  zh: 98b48ed91b145f5a
+/desktop-connection-management/5-interface-contract/5-3-what-this-does-not-do:
+  en: 7afc20fb0c88827c
+  zh: 4d74244894c6a5a3
+/desktop-connection-management/5-interface-contract/5-4-layout:
+  en: d70b426d43f88310
+  zh: f32ca1de0a83ae84
+/desktop-connection-management/5-interface-contract/5-5-empty-state:
+  en: 394b09229310bc6c
+  zh: d3f570065044e08e
+/desktop-connection-management/5-interface-contract/5-6-states-a-row-can-be-in:
+  en: f87f3f2161159cf3
+  zh: d4068165ccc2a823
+/desktop-connection-management/5-interface-contract/5-7-what-the-page-does-not-contain:
+  en: 748948233808ab7f
+  zh: 2eb2df604c83456d
+/desktop-connection-management/5-interface-contract/5-8-density:
+  en: 24b554eaafdb2486
+  zh: d884d32c8480a5ba
+/desktop-connection-management/5-interface-contract/5-9-the-welcome-page-and-the-connection-manager:
+  en: ee01b6277bc0b212
+  zh: a7a4575eb2f6a3f6
+/desktop-connection-management/5-interface-contract/5-10-the-manager-s-surface:
+  en: 84addc65a7a68231
+  zh: 24cf72132aedc732
+/desktop-connection-management/5-interface-contract/5-11-inertness-under-the-scrim:
+  en: 22f1f7219d7ee931
+  zh: 8c26ce295d08b451
+/desktop-connection-management/5-interface-contract/5-12-manager-geometry:
+  en: 6e04d6a8db2dbc34
+  zh: f6ea45450acab9ec
+/desktop-connection-management/6-plan:
+  en: 7c6626c8897635a3
+  zh: 9bc3f86ae2c128b2
+/desktop-connection-management/7-test-constraints:
+  en: 5a24852a797b6f67
+  zh: c4e944bf9c04c3c0
+/desktop-connection-management/7-test-constraints/7-1-storage:
+  en: cad374c8e5ab74e9
+  zh: afd81fe126663877
+/desktop-connection-management/7-test-constraints/7-2-actions:
+  en: 0ad4fe486c308821
+  zh: 4b992a1400deb2b6
+/desktop-connection-management/7-test-constraints/7-3-known-reading-traps:
+  en: 05f7f462c934d8ef
+  zh: ccf86ee87997ba32
+/desktop-connection-management/7-test-constraints/7-4-tests-never-read-the-machine-s-real-configuration:
+  en: 1abb142d333cfbdd
+  zh: 45b74fc2a1cc30a4
+/desktop-connection-management/7-test-constraints/7-5-interface:
+  en: ec85c71a4d4868ac
+  zh: 8701a2d135668bd7
+/desktop-connection-management/8-open-items:
+  en: fecba1ffe2c10107
+  zh: 38be3bbf4180a9b6

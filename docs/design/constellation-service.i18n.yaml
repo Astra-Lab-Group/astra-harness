@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for constellation-service.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/constellation-service.md
+/the-constellation-snapshot-and-service:
+  en: b2177b10b2ba23c2
+  zh: 2dc4388d2ee0bf40
+/the-constellation-snapshot-and-service/scope:
+  en: f7015e6400c8b790
+  zh: a44629ec19a2a99e
+/the-constellation-snapshot-and-service/problem:
+  en: 922d3abdecf3c637
+  zh: 0dd0e16bb36cdb10
+/the-constellation-snapshot-and-service/decision:
+  en: cacfcece8869ea87
+  zh: 6ff5884a89386f49
+/the-constellation-snapshot-and-service/the-ssot-shape:
+  en: b979480e8344d511
+  zh: 37d810c9b1ffdbc0
+/the-constellation-snapshot-and-service/the-agent-card-and-its-extension:
+  en: 3751ce0b67ec756e
+  zh: 703e6acba44a47d0
+/the-constellation-snapshot-and-service/rendering-rules:
+  en: a295ec8e42d1539e
+  zh: 018e921672a2ad9b
+/the-constellation-snapshot-and-service/service-surface:
+  en: c1ed78bb37d0d670
+  zh: a97c6cd4d8f04435
+/the-constellation-snapshot-and-service/non-goals:
+  en: 62bf757b55df0a79
+  zh: bffcdf25043a3cfa

@@ -1,0 +1,61 @@
+/* Base variables referenced by the token sheets and component CSS but defined
+ * upstream (deepsuite theme/global.css) — supplied here so the composite
+ * --dsw-font-* variables resolve and motion rides the upstream curve. Code
+ * font stack deliberately omits a bare `monospace` tail (Windows CJK falls
+ * back to SimSun otherwise). */
+:root {
+  --dsh-font-family-text-default: 'Ubuntu Sans', 'Noto Sans', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --dsw-font-family: var(--dsh-font-family-text-default);
+  --dsw-font-family-brand: 'Noto Sans', var(--dsh-font-family-text-default);
+  --dsh-font-family-code-default: 'Maple Mono', 'SF Mono', 'JetBrains Mono', 'Fira Code',
+    Consolas, 'Liberation Mono', Menlo, Courier;
+  --ds-font-family-code: var(--dsh-font-family-code-default);
+  --ds-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ds-transition-duration: 0.2s;
+  --ds-transition-duration-fast: 0.1s;
+  --ds-transition-duration-slow: 0.3s;
+  --dsw-radius-xs: 4px;
+  --dsw-radius-sm: 8px;
+  --dsw-radius-md: 12px;
+  --dsw-radius-lg: 16px;
+  --dsw-radius-xl: 20px;
+  --dsw-radius-panel: 28px;
+}
+
+/* Han unification: Simplified, Traditional, Japanese and Korean share
+ * codepoints but not letterforms, so the region is chosen by language rather
+ * than by stack order. Each rule keeps the Latin faces first and then names the
+ * matching Noto CJK family, falling back to the platform face for that
+ * language. No CJK font is bundled: the family is used when present. */
+:lang(zh-Hans) {
+  --dsh-font-family-text-default: 'Ubuntu Sans', 'Noto Sans', 'Noto Sans SC', 'PingFang SC',
+    'Microsoft YaHei', 'Source Han Sans SC', sans-serif;
+}
+:lang(zh-Hant) {
+  --dsh-font-family-text-default: 'Ubuntu Sans', 'Noto Sans', 'Noto Sans TC', 'PingFang TC',
+    'Microsoft JhengHei', 'Source Han Sans TC', sans-serif;
+}
+:lang(ja) {
+  --dsh-font-family-text-default: 'Ubuntu Sans', 'Noto Sans', 'Noto Sans JP', 'Hiragino Sans',
+    'Yu Gothic', Meiryo, sans-serif;
+}
+:lang(ko) {
+  --dsh-font-family-text-default: 'Ubuntu Sans', 'Noto Sans', 'Noto Sans KR',
+    'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+
+/* User font lists (--dsh-font-family-text/-code, written on body by the theme
+ * boot script and ThemePresenter) lead the built-in stacks. An unset list
+ * falls back to the built-in stack itself; the repeated families are inert. */
+body {
+  --dsw-font-family: var(--dsh-font-family-text, var(--dsh-font-family-text-default)), var(--dsh-font-family-text-default);
+  --ds-font-family-code: var(--dsh-font-family-code, var(--dsh-font-family-code-default)), var(--dsh-font-family-code-default);
+  --dsw-alias-settings-card-fill: var(--dsw-alias-bg-layer-2);
+  --dsw-alias-settings-card-stroke: var(--dsw-alias-border-l4);
+}
+
+[data-dsh-automatic-focus]:focus,
+[data-dsh-automatic-focus]:focus:focus-visible {
+  outline: none;
+}

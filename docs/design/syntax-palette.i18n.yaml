@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for syntax-palette.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/syntax-palette.md
+/:
+  en: 0d392eb27adcedbf
+  zh: a279f30a28e9ca2d
+/syntax-colour-palette:
+  en: 1c1cd31a01797c42
+  zh: 9c4304cc8c3b2012
+/syntax-colour-palette/summary:
+  en: 6ff0c58b21bf7206
+  zh: 8a80cbd778438c08
+/syntax-colour-palette/why-the-light-column-is-derived-not-reused:
+  en: 8bd0f5b09a4f57b0
+  zh: d8d519840c4ec77a
+/syntax-colour-palette/why-only-five-of-the-seven-hues-are-used:
+  en: bcc57824a6b067fc
+  zh: 630cb273cbcc394a
+/syntax-colour-palette/why-the-slots-are-checked-in-e-not-only-contrast:
+  en: 71415eb4143b23d4
+  zh: 1ae75a044d502d5b
+/syntax-colour-palette/token-names:
+  en: 5546772ee998f349
+  zh: dd9619499b3a5a60
+/syntax-colour-palette/scope:
+  en: f7e0f7c415528047
+  zh: 6ad1ea96cd5d611e

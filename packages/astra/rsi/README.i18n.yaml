@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/astra/rsi/README.md
+/:
+  en: 6036e0a8282b9afc
+  zh: 03225355399ba799
+/astra-dsh-rsi:
+  en: adf50b8f2b80d81d
+  zh: 6850d459b26ba06c
+/astra-dsh-rsi/summary:
+  en: 949b800f1f20e7d2
+  zh: 4d9f23c2ebf4dc0b
+/astra-dsh-rsi/table-of-contents:
+  en: ba4ad29c6c02fc0b
+  zh: 6b006892978a721c
+/astra-dsh-rsi/dev-note:
+  en: d4aac714ea74042c
+  zh: 6818c10ba32676dd
+/astra-dsh-rsi/model-experience:
+  en: 8edf104984a546ab
+  zh: 0d7a3aaa010ed415
+/astra-dsh-rsi/model-experience/kv-cache-effect:
+  en: 347a8d0148f37734
+  zh: 6bf3080cf7264835
+/astra-dsh-rsi/known-limitations-and-deferred-work:
+  en: 9bc5c7b3bc6065b3
+  zh: a04ad4bbea479db0

@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for surface-styling.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/surface-styling.md
+/surface-styling:
+  en: a329aebbd60453ff
+  zh: 1ccf8612d27c83d3
+/surface-styling/summary:
+  en: 76f1a273d41c8f4f
+  zh: d6afac6f001f34c2
+/surface-styling/the-shared-source:
+  en: 514083d0fde4e149
+  zh: 1aacfa7a02088d9d
+/surface-styling/theme-resolution:
+  en: 87b45aaa6da77926
+  zh: 38a0667e46bec80d
+/surface-styling/what-each-surface-owns:
+  en: 12da2ebf7500b72a
+  zh: c06744aca2fd8804
+/surface-styling/rules:
+  en: 1a6ec9f5cf01b47d
+  zh: 4c0f19a2e50dcb75

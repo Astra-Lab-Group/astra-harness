@@ -1,0 +1,68 @@
+# The astra-harness bundle: the distribution's own rows, mounted over the upstream
+# bundles a profile selects. Rows here are ours; upstream rows are untouched,
+# and a profile's own cordis.patch.yml still applies last and wins.
+#
+# Network-facing adapters are disabled by default: a distribution should not
+# open listening sockets until someone asks for them. A profile enables a row
+# by restating it with `disabled: false` and its configuration.
+
+- insert:
+    - id: astra-protocol-host
+      name: '@astra-lab-group/astra-dsh-protocol-host/plugin'
+
+    - id: astra-approval
+      name: '@astra-lab-group/astra-dsh-approval'
+
+    - id: astra-sandbox
+      name: '@astra-lab-group/astra-dsh-sandbox/plugin'
+
+    - id: astra-compaction
+      name: '@astra-lab-group/astra-dsh-compaction'
+
+    - id: astra-memory
+      name: '@astra-lab-group/astra-dsh-memory'
+
+    - id: tool-session-query
+      name: '@deepseek-ai/dsh-tool-session-query'
+
+    - id: tool-session-rewind
+      name: 'astra-dsh-session/rewind'
+
+    - id: astra-constellation
+      name: '@astra-lab-group/astra-dsh-constellation/plugin'
+
+    - id: astra-a2a
+      name: '@astra-lab-group/astra-dsh-a2a'
+      disabled: true
+
+    - id: astra-acp
+      name: '@astra-lab-group/astra-dsh-acp/plugin'
+      disabled: true
+
+    - id: acp-ws
+      name: '@astra-lab-group/astra-dsh-acp/ws'
+      disabled: true
+    - id: astra-access-gate
+      name: astra-dsh-access
+
+    # ── Capabilities every harness instance needs ──────────────────────────
+    # MCP: the standard way an agent reaches external tool services. Upstream
+    # ships the client and manager but mounts neither in base, so a distribution
+    # that expects MCP users must provide them.
+    - id: mcp-client
+      name: '@deepseek-ai/dsh-mcp-client'
+
+    # `mcp-manager` and `schedule` are deliberately NOT declared here. Both are
+    # owned by `@deepseek-ai/dsh-web-app`, which declares `mcp-manager` with
+    # `inject: [credentials]`. A bundle row is keyed by id and the later layer
+    # wins, so redeclaring them here without that inject replaced a complete row
+    # with an incomplete one and stalled the whole client graph.
+
+    # Principles delivered into the system prompt, scoped by what the session
+    # declares. This is the one row here that is a registry package rather than
+    # a workspace one: the adapter shells out to the `norma` CLI, and that CLI
+    # ships inside @astra-lab-group/astra-norma-core, which is the adapter's own
+    # published dependency. Nothing in this tree can provide it, so it is
+    # versioned like any other external dependency and pinned by the range above.
+    - id: astra-norma
+      name: '@astra-lab-group/astra-norma-dsh'

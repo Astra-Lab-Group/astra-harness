@@ -1,0 +1,9 @@
+# The rsi row: self-improvement for this harness instance.
+#
+# Disabled by default. A profile enables it by writing its own row with the
+# instance name and thresholds; nothing here writes into a working directory
+# that has not asked for it.
+- insert:
+    - id: rsi
+      name: '@astra-lab-group/astra-dsh-rsi/plugin'
+      disabled: true

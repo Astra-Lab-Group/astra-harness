@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-11-12-cordis-distribution-model.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/architecture/2026-11-12-cordis-distribution-model.md
+/agent-note-the-distribution-model-for-astralab-dsh:
+  en: 932265ddb71a6682
+  zh: d89fe6b686bd81e9
+/agent-note-the-distribution-model-for-astralab-dsh/problem:
+  en: 1df2df96abfd078d
+  zh: 0f89c1b50181e2da
+/agent-note-the-distribution-model-for-astralab-dsh/proposal:
+  en: 03526ff064b2f60b
+  zh: a4721821bc6c4d03
+/agent-note-the-distribution-model-for-astralab-dsh/alternatives-considered:
+  en: 254648323290e9e0
+  zh: 54a22e7594f8893b
+/agent-note-the-distribution-model-for-astralab-dsh/acceptance-criteria:
+  en: 264e6f1760ded673
+  zh: c1956c4d52fe8f82
+/agent-note-the-distribution-model-for-astralab-dsh/risks:
+  en: 918f1744e873069d
+  zh: 860fc90d7fec73d5

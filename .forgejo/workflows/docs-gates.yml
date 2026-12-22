@@ -1,0 +1,63 @@
+name: docs and unit gates
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [development, main]
+  pull_request:
+
+jobs:
+  gates:
+    runs-on: reproducible-guixsd
+    timeout-minutes: 90
+    steps:
+      - name: Check out the repository
+        run: |
+          git init -q .
+          git remote add origin "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"
+          git -c http.extraHeader="Authorization: token ${GITHUB_TOKEN}" fetch -q --depth 1 origin "${GITHUB_SHA}"
+          git checkout -q --detach FETCH_HEAD
+          git log --oneline -1
+      - name: Start the Guix daemon
+        env:
+          SUBSTITUTE_URLS: ${{ vars.ASTRA_SUBSTITUTE_URLS }}
+        run: |
+          # The executor image carries no /etc/guix, so its daemon authorizes no
+          # substitute key and would rebuild everything from source. Authorize the
+          # official keys the image ships, then add the cache key this repository
+          # carries. A server can answer a narinfo and still be skipped: the client
+          # discards a signature whose key it does not authorize, silently.
+          install -d -m 0755 /etc/guix
+          for PUB in /run/current-system/profile/share/guix/*.pub /gnu/store/*-guix-*/share/guix/*.pub; do
+            [ -f "$PUB" ] || continue
+            /run/current-system/profile/bin/guix archive --authorize < "$PUB"
+          done
+          /run/current-system/profile/bin/guix archive --authorize \
+            < .guix/keys/fleet-cache.pub
+          SUBS="${SUBSTITUTE_URLS:-https://hydra-guix-129.guix.gnu.org https://bordeaux.guix.gnu.org https://ci.guix.gnu.org https://mirror.sjtu.edu.cn/guix/ https://substitutes.nonguix.org https://mirrors.sjtug.sjtu.edu.cn/guix}"
+          /run/current-system/profile/bin/guix-daemon --build-users-group=guixbuild --substitute-urls="$SUBS" >/tmp/guix-daemon.log 2>&1 < /dev/null &
+          i=0
+          while [ $i -lt 30 ]; do
+            [ -S /var/guix/daemon-socket/socket ] && kill -0 $! 2>/dev/null && break
+            sleep 1
+            i=$((i+1))
+          done
+          [ -S /var/guix/daemon-socket/socket ]
+      - name: Documentation and unit gates
+        env:
+          ASTRA_CHANNEL_URL: ${{ vars.ASTRA_CHANNEL_URL }}
+          ASTRA_GUIX_MIRROR: ${{ vars.ASTRA_GUIX_MIRROR }}
+          SUBSTITUTE_URLS: ${{ vars.ASTRA_SUBSTITUTE_URLS }}
+        run: |
+          PIN=$(sed -n '/name .guix/,/commit/p' .guix/channels.scm | sed -n 's/.*(commit "\([0-9a-f]\{8\}\).*/\1/p' | head -1 | cut -c1-7)
+          /run/current-system/profile/bin/guix --version | grep -q -- "$PIN" || { echo "guix pin mismatch: $PIN"; /run/current-system/profile/bin/guix --version; exit 1; }
+          if [ -n "$ASTRA_GUIX_MIRROR" ]; then
+            sed -i "s#https://git.guix.gnu.org/guix.git#$ASTRA_GUIX_MIRROR#" .guix/channels.scm
+          fi
+          if [ -n "$ASTRA_CHANNEL_URL" ]; then
+            sed -i "s#https://github.com/Astra-Lab-Group/astra-guix.git#$ASTRA_CHANNEL_URL#" .guix/channels.scm
+          fi
+          export GIT_SSL_CAINFO="${SSL_CERT_FILE:-/runner-shared/astra-bundle.pem}"
+          if [ -d /guix-cache ]; then export XDG_CACHE_HOME=/guix-cache; fi
+          /run/current-system/profile/bin/guix time-machine -q -C .guix/channels.scm -- shell -m .guix/manifest.scm -- \
+            bash scripts/ci-doc-gates.sh
