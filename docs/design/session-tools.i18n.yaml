@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for session-tools.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/session-tools.md
+/session-tools:
+  en: 1d55f157e02b3564
+  zh: 97f8550d85336ff2
+/session-tools/tools:
+  en: 15aad4cdbccdf31d
+  zh: 01252f0e616dcd7c
+/session-tools/authorization:
+  en: fdecdc8160f8c73e
+  zh: 537df95af9bdaaca
+/session-tools/rewind:
+  en: a7b178045c64aa0b
+  zh: e7dd06b9a9fd8b2d
+/session-tools/composition:
+  en: 9fe8a2200a440db9
+  zh: 4c0060b2a54a5c99

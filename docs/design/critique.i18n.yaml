@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for critique.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/critique.md
+/subsystem-verdicts:
+  en: afa2c17845992697
+  zh: 20d8182157120537
+/subsystem-verdicts/verdict-vocabulary:
+  en: 3a39afa52951c099
+  zh: 1939b30b5c0ef243
+/subsystem-verdicts/matrix:
+  en: d85a2b8724d74428
+  zh: 882ef62f282ca564
+/subsystem-verdicts/evidence:
+  en: ff30199be9f0865c
+  zh: 46ff0f1585c6b35f
+/subsystem-verdicts/capability-gaps:
+  en: 6ac9eceb27c9c57e
+  zh: 6a55d5ef7673ff28
+/subsystem-verdicts/decision-rules:
+  en: 43ee645395d9cd4f
+  zh: a112418294c0d4d8

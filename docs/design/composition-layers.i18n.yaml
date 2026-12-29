@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for composition-layers.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/composition-layers.md
+/section:
+  en: 743fff4089498043
+  zh: 419a334f256da9e8
+/section/1:
+  en: 5487d368ab6f80c2
+  zh: c3bf8e1b1c6cdc8b
+/section/2:
+  en: c080e5c7b160e3cb
+  zh: c080e5c7b160e3cb
+/section/2/2-1-deepseek-ai-dsh-base:
+  en: 7d6d1acc4822946c
+  zh: 8dbfe8c6aaa66998
+/section/2/2-2-astra-harness:
+  en: b51059fa37cde202
+  zh: 0cc3c2b8de43154f
+/section/2/2-3-profile:
+  en: a6c9c2f4e364989a
+  zh: 474e9c17d4601e59
+/section/2/2-4-identity-layer:
+  en: 075014ce547f517c
+  zh: 8c902788539cceb3
+/section/3:
+  en: 9efb17daa78b074b
+  zh: c87b3309dcbe70f7
+/section/4:
+  en: 712eb3fedce1a68b
+  zh: 0dcdea3893dcd2a3
+/section/5-package-ownership:
+  en: 5e59c7de3ad3d2ca
+  zh: 255f0a7693bb3a0f
+/section/5-package-ownership/5-1-moving-a-package-invalidates-path-shaped-rules:
+  en: d5bdb6972ba3f257
+  zh: 058b3d4b064e2d83

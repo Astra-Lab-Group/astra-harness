@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for norma.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/norma.md
+/norma-principles-by-declared-scope:
+  en: a2eede5b6531ba9a
+  zh: 2b9f94eb3a479d86
+/norma-principles-by-declared-scope/1-the-gap-this-fills:
+  en: 323919642918b5ab
+  zh: 7279b981edd748dc
+/norma-principles-by-declared-scope/2-why-the-scope-is-declared-not-observed:
+  en: 79b2f53d0b6f6359
+  zh: b1c9f1c175690ac0
+/norma-principles-by-declared-scope/3-what-a-declaration-does:
+  en: 90ecaedf82f1d9d6
+  zh: b4efc3c0f40d32a6
+/norma-principles-by-declared-scope/4-delivery:
+  en: 85d85988876f71de
+  zh: aa1fece52efc42cc
+/norma-principles-by-declared-scope/5-why-it-is-a-core-capability:
+  en: 7fe443cd5cd63b4c
+  zh: 3f4bb06e8d773443
+/norma-principles-by-declared-scope/6-boundaries:
+  en: 2a318798b46626cf
+  zh: b37213e3f99d9c7a

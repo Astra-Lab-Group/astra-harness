@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for protocol-host.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/protocol-host.md
+/protocol-host:
+  en: 7a7ea164b9b61376
+  zh: fa9e2ea84b01905c
+/protocol-host/planes:
+  en: 8dd37376d3958c67
+  zh: f687e3b8335cee6c
+/protocol-host/operations:
+  en: 8e49ad67a3ad2ec1
+  zh: 6fb2eae159fd9dda
+/protocol-host/adapter-contract:
+  en: c0511ec6a392808e
+  zh: da7537c959f286d3
+/protocol-host/dependencies:
+  en: 65b1d6000240a9ef
+  zh: 1ac36fb0bf32c8ce
+/protocol-host/non-goals-for-this-version:
+  en: 529596dada7cf9c1
+  zh: a10f54077988be6a
+/protocol-host/migration:
+  en: a0e5c26d77e68de1
+  zh: 6f1f67003422a3a2

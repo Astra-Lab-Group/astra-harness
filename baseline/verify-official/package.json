@@ -1,0 +1,24 @@
+{
+  "name": "dsh-profile-verify",
+  "private": true,
+  "dependencies": {
+    "astra-dsh-approval": "link:../astra-dsh-approval",
+    "astra-dsh-compaction": "link:../astra-dsh-compaction",
+    "astra-dsh-constellation": "link:../astra-dsh-constellation",
+    "astra-dsh-memory": "link:../astra-dsh-memory",
+    "astra-dsh-messaging-discord": "link:../astra-dsh-messaging-discord",
+    "astra-dsh-messaging-matrix": "link:../astra-dsh-messaging-matrix",
+    "astra-dsh-messaging-qq": "link:../astra-dsh-messaging-qq",
+    "astra-dsh-messaging-telegram": "link:../astra-dsh-messaging-telegram",
+    "astra-dsh-protocol-host": "link:../astra-dsh-protocol-host",
+    "astra-dsh-sandbox": "link:../astra-dsh-sandbox"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-headless"
+      ]
+    }
+  }
+}

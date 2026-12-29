@@ -1,0 +1,7 @@
+# 上游溯源 —— 本派生当前基于的上游快照
+# 每次同步由 scripts/sync-upstream.sh 重写；不要手工编辑。
+base_tag=dsh-v0.2.2-rc.3
+synced_at=2026-11-14
+fetched_via=remote upstream (github.com/deepseek-ai/deepseek-harness), direct
+verified=git ls-remote tag dsh-v0.2.2-rc.3 → tag resolved (match)
+toolchain=Guix (node 24.18.0 + headers, gcc 16.2.0, pnpm JS entry)

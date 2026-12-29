@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write README.md
+/astra-harness:
+  en: 8904eea33feb5a5e
+  zh: 638cb61289bee736
+/astra-harness/what-the-distribution-adds:
+  en: 3c692a440a38c25b
+  zh: 5c26b66fc500dfd0
+/astra-harness/what-the-distribution-adds/self-improvement-and-what-it-costs:
+  en: e20c018c242db21d
+  zh: 5caeb44d0bd75edc
+/astra-harness/developer-preview:
+  en: ac54da1aa00fd423
+  zh: 93b9b8beee84b115
+/astra-harness/run:
+  en: 522394f5fc385fd2
+  zh: d254ab25a7aac0dc
+/astra-harness/run/run-from-source:
+  en: 4f44188192b08f97
+  zh: 42a0d2c5261d1e1d
+/astra-harness/community-and-support:
+  en: bb2c1c2387b14d06
+  zh: f9e7ed5ad309e0b2
+/astra-harness/contributing:
+  en: cabc2d3e9f8898bd
+  zh: 83b6d238bae29ce3
+/astra-harness/development:
+  en: 803ca2b11b497bed
+  zh: 8b4071eb0e7783ef
+/astra-harness/citation:
+  en: 6704e9e5a8d49a91
+  zh: 85c9cdd8d56f8e9d
+/astra-harness/license:
+  en: dd11d9f4c371ecde
+  zh: 24d1b0fc54ad0c40

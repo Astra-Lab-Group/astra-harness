@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+    <title></title>
+    <link rel="stylesheet" href="design-platform.css">
+    <style>
+      /* The mask dims; it does not replace. A reader has to see the page they are
+         about to return to, so the fill is translucent and carries no blur -
+         `docs/design/desktop-connections.md` §5.10, consistent with the mask the
+         application already puts behind modals (`docs/web-styling.md`). */
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: transparent;
+      }
+      body {
+        background: rgba(0, 0, 0, 0.4);
+        cursor: default;
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      /* A dark theme needs a slightly stronger fill to read as the same weight,
+         because the page under it is already dark. */
+      body[data-ds-dark-theme] {
+        background: rgba(0, 0, 0, 0.55);
+      }
+    </style>
+  </head>
+  <body>
+    <script src="shell-theme.js"></script>
+    <script src="scrim.js"></script>
+  </body>
+</html>
