@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for distribution.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/distribution.md
+/distribution-model:
+  en: 3e198696375e54d1
+  zh: 36335e5a0618ad5c
+/distribution-model/layers:
+  en: 180ed135cf123a6c
+  zh: 9888fbf251e5cd73
+/distribution-model/plugin-classes:
+  en: bc121b5f4b64eb8a
+  zh: 0a0581a3335cb4de
+/distribution-model/performance-boundary:
+  en: 53f3383fc183bd09
+  zh: 7b3d79a757ddbbf0
+/distribution-model/ownership:
+  en: 75fee801dee7f92e
+  zh: fa7f292285b92c7e
+/distribution-model/upstream-sync:
+  en: c69949dae00240d9
+  zh: 117f61ae416e4395
+/distribution-model/extension-priority:
+  en: a8dd3c9c518219c7
+  zh: e7d476e8b42422b4
+/distribution-model/bundles:
+  en: 367e4e061eaca4aa
+  zh: 400430a87eb667b7
+/distribution-model/compaction:
+  en: b7e0d597a9ce1a1a
+  zh: 537b42304f0528ef
+/distribution-model/provided-packages:
+  en: a052b3edf157855d
+  zh: e79c5cf726bc35bd
+/distribution-model/capability-repositories:
+  en: b6984e8b63462e3c
+  zh: eb615a5656250ba9
+/distribution-model/capability-repositories/what-each-repository-ships:
+  en: f3eb689cd44a2910
+  zh: c9329972d8db9255
+/distribution-model/capability-repositories/one-version-per-repository:
+  en: c2bc812b8592b008
+  zh: 8b8c5d322c2e3901
+/distribution-model/capability-repositories/how-this-distribution-depends-on-them:
+  en: a8645c539244534a
+  zh: bdf8d2382985833f
+/distribution-model/capability-repositories/publishing:
+  en: 6e2d2614e070c645
+  zh: f709618a867f042d
+/distribution-model/compatibility-declarations:
+  en: 27bcd08d5cdbea54
+  zh: b3318a75b745bb45
+/distribution-model/composition-requirements:
+  en: 2273aaeef6a1d650
+  zh: 0db29af233da6f64
+/distribution-model/multi-host-capabilities:
+  en: 112db25bd51f51ac
+  zh: 770640df832b71db
+/distribution-model/splitting-a-package-out:
+  en: a47aded6c13ca272
+  zh: 4536c6916567e1a3
+/distribution-model/forked-packages:
+  en: 456dba7c3d47b3c1
+  zh: 4279b93f87b05223
+/distribution-model/forked-packages/rewind-contract:
+  en: a5f90b0af64d8fbf
+  zh: 12eaa5523aec5bba
+/distribution-model/forked-packages/session-query-contract:
+  en: acd646cf32058f9c
+  zh: e8e6367db1d2fdd2
+/distribution-model/related-documents:
+  en: e649b6e0efbe4175
+  zh: c932c34a8e3c334f

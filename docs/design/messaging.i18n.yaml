@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for messaging.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/messaging.md
+/messaging:
+  en: aa4743469ee034e6
+  zh: f8cfc67f1d14a33b
+/messaging/what-this-distribution-adds:
+  en: 74049b2bc11895b5
+  zh: 722e33f8cd45874d
+/messaging/platform-matrix:
+  en: dd195186733ebfeb
+  zh: 504dfb414e7f0a2d
+/messaging/shared-behaviour:
+  en: 97986beb6ba51e98
+  zh: a2ef8f6a3cac1f1d
+/messaging/secrets:
+  en: 0ead38d6b8dec0ea
+  zh: 35d0c715b0bb100a
+/messaging/non-goals:
+  en: 5441d1c3f0092f1d
+  zh: d6ebd9324fc8f605
+/messaging/removal-condition:
+  en: 2f451b84f1eccd42
+  zh: 6e44d4a3d8d5074f

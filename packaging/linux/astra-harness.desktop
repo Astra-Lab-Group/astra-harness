@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Astra Harness
+GenericName=Agentic development harness
+Comment=Build, run and review work with a local agent harness
+Exec=@EXEC@ %U
+Icon=@ICON@
+Terminal=false
+Categories=Development;
+Keywords=harness;agent;ide;session;
+MimeType=x-scheme-handler/dsh;

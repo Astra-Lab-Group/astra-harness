@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for approval.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/approval.md
+/approval-the-decision-chain:
+  en: 6bdb802e36e8c9d4
+  zh: 18aab2e2c057ba1a
+/approval-the-decision-chain/scope:
+  en: 2f10314e4feb3479
+  zh: 7c8b6181f2f88dd6
+/approval-the-decision-chain/what-upstream-provides-and-what-it-lacks:
+  en: 535fe4366c0bc7fd
+  zh: 532701d14a084089
+/approval-the-decision-chain/the-chain:
+  en: e88536824978b069
+  zh: 79b1ee35254783e0
+/approval-the-decision-chain/sources:
+  en: b4fb517cc53a93c8
+  zh: bd96968d442421a8
+/approval-the-decision-chain/decision-record:
+  en: 666452edbc51c06f
+  zh: f53dae8389ad6b73
+/approval-the-decision-chain/named-presets:
+  en: 4c80eb86b9f7269b
+  zh: 73ca337de276890a
+/approval-the-decision-chain/non-goals:
+  en: 776df71a33d9f91a
+  zh: 49297178ad145bdd
+/approval-the-decision-chain/removal-condition:
+  en: dcf31ae344821f58
+  zh: 1bcb7b598aff819d
+/approval-the-decision-chain/failure-semantics:
+  en: eaa49158737429f8
+  zh: 8f57589879e6c446

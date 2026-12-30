@@ -1,0 +1,58 @@
+name: Release (ah)
+
+# Cut the GitHub release for a distribution tag. This repository is the
+# distribution's release surface, and `ah-v<version>` is the only tag shape that
+# names a release — `ah-v<member>-v<version>` names one member's npm
+# publication, so the tag filter matches only tags whose version starts with a
+# digit. The notes come from the manifest the tag names, so a release never
+# states a composition the tree does not pin.
+
+on:
+  push:
+    tags:
+      - 'ah-v[0-9]*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Distro tag to cut the release for (ah-v<version>)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the tree the tag names
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref }}
+
+      - name: Cut the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+        run: |
+          set -euo pipefail
+          version=${TAG#ah-v}
+          manifest="release/ah-${version}.yaml"
+          if [ ! -f "$manifest" ]; then
+            echo "::error::${TAG} names no manifest at ${manifest}"
+            exit 1
+          fi
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "a release for ${TAG} already exists; leaving it as cut"
+            exit 0
+          fi
+          # A release whose bundle still ships an alpha is a pre-release even
+          # when the distro version itself carries no hyphen.
+          bundle=$(grep -A3 '^  astra-harness:' "$manifest" | sed -n 's/^    version: //p' | head -1)
+          pre=
+          case "${version}-${bundle}" in *-*) pre=--prerelease ;; esac
+          python3 scripts/release/ah-release-notes.py "$version" > release-notes.md
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" \
+            --title "Astra Harness ${version}" \
+            --notes-file release-notes.md \
+            $pre

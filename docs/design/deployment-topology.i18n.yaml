@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for deployment-topology.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/deployment-topology.md
+/section:
+  en: 364aa843a95b4e4d
+  zh: d741b7d9878009a0
+/section/1:
+  en: a3941192066c3d3d
+  zh: 71161a628d26a331
+/section/2-why-not-put-instances-under-agents:
+  en: 6d6d1c095b158451
+  zh: 0d5374b0f85965f4
+/section/3-what-each-instance-owns:
+  en: 58326a7875c2d1a1
+  zh: 3c4958dc3352183c
+/section/4-four-write-paths-no-overlap:
+  en: 7c48d6aa3d7ae011
+  zh: 0582a99173f281f1
+/section/5-brand-aliases:
+  en: 4ac929ae518dcdb4
+  zh: 41492cd837c65dde
+/section/6-the-current-dsh-deployment-and-what-changes:
+  en: 7254ceec79a9906d
+  zh: edb67c1bbda05151
+/section/7-migration-is-a-deployment-change-not-a-code-change:
+  en: 5d034fc070d22b16
+  zh: f744cf3f532c37f8
+/section/8:
+  en: ed9e134c17742faf
+  zh: 4fc0401705b1dd72
+/section/9:
+  en: a7897ea83f76aa3a
+  zh: 724950a07b58959c
+/section/9/section:
+  en: bc72d27bb1ab8f36
+  zh: 5c88aca25bc59b8f
+/section/9/home:
+  en: 53c1e842fbaf014d
+  zh: 8e0a647e84bd9314
