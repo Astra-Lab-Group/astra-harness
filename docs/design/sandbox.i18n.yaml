@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for sandbox.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/sandbox.md
+/sandbox-the-linux-backend-and-its-capability-matrix:
+  en: 4829828a34d00a35
+  zh: bd359e586844dc04
+/sandbox-the-linux-backend-and-its-capability-matrix/scope:
+  en: 09cdcb992685f903
+  zh: 34d73aece182edb5
+/sandbox-the-linux-backend-and-its-capability-matrix/what-upstream-provides:
+  en: 4d244b47174c3af3
+  zh: 44a9a739da9987f2
+/sandbox-the-linux-backend-and-its-capability-matrix/what-this-distribution-adds:
+  en: 4e92a843923ac4f3
+  zh: 094de9971bfb3979
+/sandbox-the-linux-backend-and-its-capability-matrix/capability-declaration:
+  en: ead9d566deeef2b4
+  zh: a27795014a4d8f8e
+/sandbox-the-linux-backend-and-its-capability-matrix/platform-reality:
+  en: 8f7b3dc18953b617
+  zh: 997c13f67e69bf84
+/sandbox-the-linux-backend-and-its-capability-matrix/non-goals:
+  en: c31c8ec2ec393dcc
+  zh: 7a719fa072562a3a
+/sandbox-the-linux-backend-and-its-capability-matrix/removal-condition:
+  en: 6f23e90657a31441
+  zh: e549ea675db18d35
+/sandbox-the-linux-backend-and-its-capability-matrix/failure-semantics:
+  en: fc88b4c21b76e7a0
+  zh: e66b7dcb949c7009

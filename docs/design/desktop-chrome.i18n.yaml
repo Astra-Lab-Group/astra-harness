@@ -1,0 +1,76 @@
+# Bilingual-pair consistency record for desktop-chrome.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/desktop-chrome.md
+/desktop-window-chrome:
+  en: e303455227606cf8
+  zh: de131f9937e5ae88
+/desktop-window-chrome/1-why-the-shell-needs-a-resident-area-of-its-own:
+  en: 8b14ba76e4a313ed
+  zh: 00bdd5f303914ad0
+/desktop-window-chrome/1-why-the-shell-needs-a-resident-area-of-its-own/1-1-the-current-implementation-is-not-this-shape:
+  en: 9b0f9cc1696d38fe
+  zh: 2821b59f7adc8174
+/desktop-window-chrome/2-window-division:
+  en: 455ebb3f8bb55d17
+  zh: f6af704adfad256f
+/desktop-window-chrome/2-window-division/2-1-two-windows-one-layering:
+  en: 4fcc5182479c56a3
+  zh: 5b59f005039626fe
+/desktop-window-chrome/2-window-division/2-2-sizing-follows-the-content:
+  en: 39e8533e4181aafa
+  zh: 3a614da64051def6
+/desktop-window-chrome/3-the-rail:
+  en: 7c5adb2562cf560f
+  zh: 9072b7827d475790
+/desktop-window-chrome/4-the-connection-menu:
+  en: f2944231aa8cb849
+  zh: 1a24b5d5a39b8d23
+/desktop-window-chrome/4-the-connection-menu/4-1-the-scrim:
+  en: df55fef028a11b95
+  zh: 64bc751729b60ecd
+/desktop-window-chrome/4-the-connection-menu/4-2-clicking-the-scrim-closes:
+  en: 686b6528bc8ae970
+  zh: c18e4da51d7cb8d6
+/desktop-window-chrome/4-the-connection-menu/4-3-menu-contents:
+  en: c8b68c69e6768192
+  zh: 746b7c9ec5905264
+/desktop-window-chrome/4-the-connection-menu/4-4-editing-and-the-default:
+  en: 5ed43ad0837bbfdf
+  zh: eaf8a27fa5903449
+/desktop-window-chrome/5-caption-buttons:
+  en: 6175b63699ccedd5
+  zh: 816775bca58a64b7
+/desktop-window-chrome/6-one-source-for-geometry:
+  en: 21f319ef8c1fc499
+  zh: 304f6faa4cbbf389
+/desktop-window-chrome/7-multiple-windows:
+  en: 147f2633e6556aed
+  zh: 13b78bb7c540cf95
+/desktop-window-chrome/7-multiple-windows/7-1-every-window-is-a-peer:
+  en: aad17beb2c11daeb
+  zh: a2e6d16ccd7b89f9
+/desktop-window-chrome/7-multiple-windows/7-2-opening-a-window:
+  en: 1992f1ff78256698
+  zh: 1f51dd6f4d9aefc1
+/desktop-window-chrome/7-multiple-windows/7-3-what-each-window-owns:
+  en: 6e99acaa67f73483
+  zh: ff198501d8d057f9
+/desktop-window-chrome/7-multiple-windows/7-4-closing:
+  en: c964dc85d7e13078
+  zh: fd381239f5ea6866
+/desktop-window-chrome/7-multiple-windows/7-5-why-the-windows-are-not-a-tab-bar:
+  en: 7b48522a6f764bd0
+  zh: 948bd821cdb7d8da
+/desktop-window-chrome/7-multiple-windows/7-6-implementation-shape:
+  en: 25e42fcf24621276
+  zh: 32ff3813fbe5543b
+/desktop-window-chrome/7-multiple-windows/7-7-what-this-costs:
+  en: dea02bafba2c98f4
+  zh: 0b8293f768ec4f8d
+/desktop-window-chrome/8-contracts-and-tests:
+  en: 1652ca486ca272dd
+  zh: 4fc071c3e63259d0
+/desktop-window-chrome/9-open-items:
+  en: 14fc1f2e9dad6dc0
+  zh: b21a985a96bdabf0

@@ -1,0 +1,271 @@
+/*
+ * The welcome page.
+ *
+ * The skeleton is the one this window already used before the rewrite: a brand row,
+ * a flexible body, and a fixed action block. `docs/design/desktop-connections.md`
+ * §5.4 fixes the content; the measurements below are Swiss practice - one grid, one
+ * measure, hierarchy from size and space rather than colour.
+ *
+ * The first attempt replaced this skeleton with a bare list and a 5px-padded
+ * button. It was not under-designed; it had no structure to be designed onto.
+ */
+/* These short names must be declared on `body`, not on `:root`: the theme defines
+ * its aliases on `body`, and a custom property on a child is not visible to its
+ * ancestor. `:root` reading `var(--dsw-alias-label-primary)` resolves to nothing,
+ * silently invalidating every declaration built on it - which is why the first
+ * version had no button fill or border while its text still looked right. */
+body {
+  --ink: var(--dsw-alias-label-primary);
+  --ink-soft: var(--dsw-alias-label-secondary);
+  --ink-faint: var(--dsw-alias-label-tertiary);
+  --inverse: var(--dsw-alias-label-primary-inverted);
+  --rule: var(--dsw-alias-border-l3);
+  --rule-faint: var(--dsw-alias-border-l2);
+  --hover: var(--dsw-alias-interactive-bg-hover);
+  --focus: var(--dsw-alias-link);
+  --danger: var(--dsw-alias-state-error-primary);
+  --ok: var(--dsw-alias-state-success-primary);
+  /* The one measure the page allows itself; rows and actions share it. */
+  --measure: 340px;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--dsw-alias-bg-base);
+  color: var(--ink);
+  font: 13px/1.5 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#root,
+.welcome {
+  height: 100%;
+}
+
+/* Three bands: the mark, the body, the actions. The body is the only flexible
+   one, so the action block sits on the same baseline whatever the list length. */
+.welcome {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  padding: 36px 48px 40px;
+  gap: 0;
+}
+
+.welcome__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-self: start;
+  padding-bottom: 28px;
+}
+
+/* The mark carries the brand at a reading size; it is not decoration to be
+   scaled with the window. */
+.welcome__mark {
+  display: block;
+  width: 14px;
+  height: 14px;
+  background: var(--ink);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.welcome__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.welcome__body {
+  align-self: center;
+  width: 100%;
+  max-width: var(--measure);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 0;
+}
+
+/* The tagline is the page's voice: larger and lighter than body text, which is
+   how the earlier version failed - it set the sentence at 13px and left no
+   hierarchy above the list. */
+.welcome__lede {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.welcome__empty {
+  margin: 0;
+  color: var(--ink-faint);
+  font-size: 13px;
+}
+
+.welcome__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 100%;
+  overflow: auto;
+  border-top: 0.5px solid var(--rule-faint);
+}
+
+/* A row is the managed object: a dot, a label, an address, one action. The grid
+   keeps every row aligned on the same columns, which a flex row does not. */
+.row {
+  display: grid;
+  grid-template-columns: 8px 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+  row-gap: 1px;
+  align-items: center;
+  padding: 11px 2px;
+  border-bottom: 0.5px solid var(--rule-faint);
+  text-align: left;
+}
+
+@media (hover: hover) {
+  .row:hover { background: var(--hover); }
+}
+
+.row__dot {
+  grid-row: 1;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ok);
+}
+
+.row__dot--hollow {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ink-faint);
+}
+
+.row__label {
+  grid-row: 1;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.row__badge {
+  grid-row: 1;
+  grid-column: 3;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.row__address {
+  grid-row: 2;
+  grid-column: 2 / span 2;
+  color: var(--ink-faint);
+  font-size: 11.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.row__address--failure { color: var(--danger); }
+
+.row__actions {
+  grid-row: 1;
+  grid-column: 3;
+}
+
+/* The row's action is secondary to the page's: an outline, not a fill, because
+   the page's own action block is what a first-time reader should find first. */
+.row__action {
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .row__action:hover { background: var(--hover); }
+}
+
+.row__action:disabled { opacity: 0.45; cursor: default; }
+
+/* The action block: a fixed measure, one button per intent, 44px tall. */
+.welcome__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: var(--measure);
+  max-width: 100%;
+  padding-top: 26px;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 44px;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+@media (hover: hover) {
+  .action:hover { background: var(--hover); }
+}
+
+.action:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* One filled action per screen: the primary path. Everything else is outlined,
+   so a reader does not have to compare two equal weights to find the first step. */
+.action--primary {
+  color: var(--inverse);
+  background: var(--ink);
+  border-color: transparent;
+}
+
+@media (hover: hover) {
+  .action--primary:hover { background: var(--ink-soft); }
+}
+
+/* The third action is a way out, not a way in: no border, quieter than the two
+   that start a connection. */
+.action--quiet {
+  height: 32px;
+  border-color: transparent;
+  color: var(--ink-faint);
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+@media (hover: hover) {
+  .action--quiet:hover { background: transparent; color: var(--ink-soft); text-decoration: underline; }
+}

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for naming.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/design/naming.md
+/naming:
+  en: 6fd38437a8f8e47d
+  zh: 6a999a739c5b3625
+/naming/names:
+  en: 048b4dfeba8ccd1c
+  zh: ebe8ddae46c1ccfa
+/naming/product-boundary:
+  en: 3d3bd5b7384fd763
+  zh: bee6d9128ed53807
+/naming/layers:
+  en: e86017fcdcc56755
+  zh: 5f40998bf5abdacb
+/naming/migration:
+  en: a8adbb1279413587
+  zh: 20202236cf48aee0

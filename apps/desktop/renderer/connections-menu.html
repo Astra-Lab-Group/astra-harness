@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>Connections</title>
+    <link rel="stylesheet" href="design-platform.css">
+
+    <style>
+      html,
+      /* The sheet defines `--dsw-alias-*`; shell documents speak short roles.
+         This block is the only place that translates between them, so a colour
+         is still decided once - in the sheet - and named once, here. */
+      :root {
+        --foreground: var(--dsw-alias-label-primary);
+        --muted-foreground: var(--dsw-alias-label-tertiary);
+        --card: var(--dsw-alias-bg-layer-2);
+        --border: var(--dsw-alias-border-l3);
+        --accent: var(--dsw-alias-interactive-bg-hover);
+      }
+
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: var(--card, #232324);
+        color: var(--foreground, #f9fafb);
+        font: inherit;
+        font-size: 13px;
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      /* The panel is the menu; the scrim is unnecessary because the host page is
+         hidden while this view is visible. */
+      main {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 8px;
+        box-sizing: border-box;
+        gap: 2px;
+      }
+      h1 {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted-foreground, #cfd3d6);
+        margin: 4px 6px 8px;
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        overflow-y: auto;
+        flex: 1;
+      }
+      li {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 8px;
+        border-radius: 7px;
+      }
+      li:hover {
+        background: var(--accent, rgba(255, 255, 255, 0.08));
+      }
+      .label {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .detail {
+        grid-column: 1 / -1;
+        font-size: 11px;
+        color: var(--muted-foreground, #cfd3d6);
+      }
+      .unreachable .label {
+        color: var(--muted-foreground, #cfd3d6);
+      }
+      button {
+        border: 1px solid var(--border, rgba(255, 255, 255, 0.16));
+        border-radius: 6px;
+        background: transparent;
+        color: inherit;
+        cursor: pointer;
+        font: inherit;
+        font-size: 11px;
+        padding: 3px 8px;
+      }
+      button:hover {
+        background: var(--accent, rgba(255, 255, 255, 0.12));
+      }
+      button.primary {
+        border-color: var(--foreground, rgba(255, 255, 255, 0.35));
+      }
+      footer {
+        border-top: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+        padding: 8px 6px 2px;
+      }
+      .empty {
+        padding: 12px 8px;
+        color: var(--muted-foreground, #cfd3d6);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Connections</h1>
+      <ul id="rows"></ul>
+      <footer><button id="manage" type="button">Manage connections…</button></footer>
+    </main>
+    <script src="./connections-menu.js"></script>
+  </body>
+</html>

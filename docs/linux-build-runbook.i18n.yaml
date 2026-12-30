@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for linux-build-runbook.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/linux-build-runbook.md
+/linux-build-runbook-dsh-desktop-artefact:
+  en: 14fec064c0827e50
+  zh: 761cef5426a0d8c8
+/linux-build-runbook-dsh-desktop-artefact/0-prerequisites:
+  en: 5e8330f2bd98edad
+  zh: e2b4b91549362b9a
+/linux-build-runbook-dsh-desktop-artefact/1-network-egress:
+  en: 05d3c5c8a101977c
+  zh: 107d315fd68ce023
+/linux-build-runbook-dsh-desktop-artefact/2-gui-runtime-on-a-headless-host:
+  en: 27c85f0f66927028
+  zh: 9ea8253962fa056d
+/linux-build-runbook-dsh-desktop-artefact/3-build:
+  en: f01a05aef175114d
+  zh: e62f9ea50470e219
+/linux-build-runbook-dsh-desktop-artefact/3-build/3-0-put-the-toolchain-in-a-shell:
+  en: 41fa0615a430b042
+  zh: 86ff8d7a5094f2e5
+/linux-build-runbook-dsh-desktop-artefact/4-package:
+  en: b5bcb43dcf66cad3
+  zh: bbf0ee48a8297112
+/linux-build-runbook-dsh-desktop-artefact/4-5-install-the-desktop-is-another-surface-on-the-same-home-not-a-node:
+  en: cfc33ee90017699a
+  zh: cdcaac2549b0e476
+/linux-build-runbook-dsh-desktop-artefact/5-acceptance-three-checks-all-required:
+  en: a436a409e0f012d5
+  zh: bac19102f20c931c
+/linux-build-runbook-dsh-desktop-artefact/6-known-traps-all-hit:
+  en: 668edb49919b7590
+  zh: 1ff425e117419851
