@@ -87,7 +87,7 @@
     "@deepseek-ai/dsh-session-persistence-jsonl": "workspace:*",
     "@astra-lab-group/astra-dsh-session-query": "0.1.0-alpha.4",
     "@deepseek-ai/dsh-typert-registry": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
   },
   "files": [
     "locale/*.json",

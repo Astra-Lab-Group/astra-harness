@@ -32,7 +32,7 @@
     "@astra-lab-group/astra-dsh-protocol-host": "0.1.0-alpha.3",
     "@astra-lab-group/astra-dsh-sandbox": "0.1.0-alpha.2",
     "@astra-lab-group/astra-dsh-vault": "0.1.0-alpha.7",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14",
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15",
     "@astra-lab-group/astra-dsh-session": "0.1.0-alpha.8",
     "@astra-lab-group/astra-norma-dsh": "^0.1.1",
     "@deepseek-ai/dsh-mcp-client": "workspace:*",

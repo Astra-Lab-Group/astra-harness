@@ -30,7 +30,7 @@ overrides:
   '@astra-lab-group/astra-dsh-session-query': 0.1.0-alpha.4
   '@astra-lab-group/astra-dsh-credentials': 0.1.0-alpha.11
   '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7
-  '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.14
+  '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.15
   '@astra-lab-group/astra-dsh-access': 0.1.0-alpha.3
   'extract-zip>yauzl': '3.4.0'
   '@deepseek-ai/cosmokit': 'link:vendor/cosmokit'
@@ -158,7 +158,7 @@ minimumReleaseAgeExclude:
   - '@astra-lab-group/astra-dsh-approval@0.1.0-alpha.2'
   - '@astra-lab-group/astra-dsh-memory@0.1.0-alpha.2'
   - '@astra-lab-group/astra-dsh-compaction@0.1.0-alpha.2 || 0.1.0-alpha.3'
-  - '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.14'
+  - '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.15'
   - '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.7'
 patchedDependencies:
   '@botiverse/oar@0.67.0': patches/@botiverse__oar@0.67.0.patch

@@ -18,7 +18,7 @@ overrides:
   '@astra-lab-group/astra-dsh-session-query': 0.1.0-alpha.4
   '@astra-lab-group/astra-dsh-credentials': 0.1.0-alpha.11
   '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7
-  '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.14
+  '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.15
   '@astra-lab-group/astra-dsh-access': 0.1.0-alpha.3
   extract-zip>yauzl: 3.4.0
   '@deepseek-ai/cosmokit': link:vendor/cosmokit
@@ -64,8 +64,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -992,8 +992,8 @@ importers:
   apps/web:
     dependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -1385,8 +1385,8 @@ importers:
         version: 8.21.3
     devDependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
         specifier: 0.1.0-alpha.7
         version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
@@ -1511,8 +1511,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-rsi':
         specifier: 0.1.0-alpha.2
         version: 0.1.0-alpha.2(@deepseek-ai/cordis-plugin-group@1.1.0(@deepseek-ai/cordis-plugin-loader@1.1.0(@deepseek-ai/cordis@vendor+cordis)(node-addon-require-builtin@0.1.9))(@deepseek-ai/cordis@vendor+cordis))(@deepseek-ai/cordis-plugin-include@1.1.0(@deepseek-ai/cordis-plugin-loader@1.1.0(@deepseek-ai/cordis@vendor+cordis)(node-addon-require-builtin@0.1.9))(@deepseek-ai/cordis@vendor+cordis))(@deepseek-ai/cordis-plugin-loader@1.1.0(@deepseek-ai/cordis@vendor+cordis)(node-addon-require-builtin@0.1.9))(@deepseek-ai/dsh-home-paths@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis))(@deepseek-ai/dsh-launch-environment@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis))(react@19.3.1)
@@ -1686,8 +1686,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -1816,8 +1816,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -2524,8 +2524,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-memory':
         specifier: 0.1.0-alpha.2
         version: 0.1.0-alpha.2
@@ -3607,8 +3607,8 @@ importers:
   packages/client/connection:
     dependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -5184,8 +5184,8 @@ importers:
         version: link:../../../vendor/cordis
     devDependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -5971,8 +5971,8 @@ importers:
         version: link:../../../vendor/schemastery
     devDependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -6166,8 +6166,8 @@ importers:
         version: link:../../../vendor/schemastery
     devDependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/dsh-api-remotes':
         specifier: workspace:*
         version: link:../../api/remotes
@@ -6409,8 +6409,8 @@ importers:
         version: link:../../../vendor/cordis
     devDependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/dsh-api-remotes':
         specifier: workspace:*
         version: link:../../api/remotes
@@ -8381,8 +8381,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
 
   packages/credentials/deepseek-account:
     dependencies:
@@ -8418,8 +8418,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/dsh-authorization':
         specifier: workspace:*
         version: link:../authorization
@@ -9324,8 +9324,8 @@ importers:
         version: 4.6.6
     devDependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -11909,8 +11909,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -12038,8 +12038,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -13121,8 +13121,8 @@ importers:
   packages/host/frontend-static:
     dependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
         specifier: 0.1.0-alpha.7
         version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
@@ -13638,8 +13638,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -13809,8 +13809,8 @@ importers:
         specifier: 0.1.0-alpha.11
         version: 0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-session':
         specifier: 0.1.0-alpha.8
         version: 0.1.0-alpha.8(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
@@ -18383,8 +18383,8 @@ importers:
   packages/web/web-deepseek-api:
     dependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
         specifier: 0.1.0-alpha.7
         version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
@@ -18463,8 +18463,8 @@ importers:
   packages/web/web-search-deepseek:
     dependencies:
       '@astra-lab-group/astra-dsh-keyring':
-        specifier: 0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
         specifier: 0.1.0-alpha.7
         version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
@@ -19526,8 +19526,8 @@ packages:
     peerDependencies:
       '@deepseek-ai/cordis': ^4.1.0
 
-  '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.14':
-    resolution: {integrity: sha512-KUW9+w0e6KOb+qY2MrQnzSVH1AKhPdsKsgX1Lg1aKgVOfKoyK/OW5W68bW/ySSAKwQmSEwzuHMjkTh8KA6TXkg==}
+  '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.15':
+    resolution: {integrity: sha512-TDY0wvACnfz3wEFKrObQtn0s3qpSeCGee4HtwMSCqEcrmGpkTNlHQ1eOpj1zXuwMJi1bdwP6qyTXx42qKrdQhg==}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.1.0
 
@@ -27600,7 +27600,7 @@ snapshots:
       '@deepseek-ai/dsh-brand': link:packages/util/brand
       '@deepseek-ai/schemastery': link:vendor/schemastery
 
-  '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.14(@deepseek-ai/cordis@vendor+cordis)':
+  '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.15(@deepseek-ai/cordis@vendor+cordis)':
     dependencies:
       '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis': link:vendor/cordis

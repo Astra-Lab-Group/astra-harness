@@ -59,7 +59,7 @@
     "@deepseek-ai/dsh-util-values": "workspace:*",
     "@deepseek-ai/dsh-remote-mock": "workspace:*",
     "@deepseek-ai/dsh-client-product-analytics": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
   },
   "dependencies": {
     "@deepseek-ai/schemastery": "workspace:~"

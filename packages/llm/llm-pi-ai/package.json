@@ -41,7 +41,7 @@
     "@deepseek-ai/dsh-launch-environment": "workspace:*",
     "@deepseek-ai/dsh-llm": "workspace:*",
     "@deepseek-ai/dsh-timeout": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
   },
   "dependencies": {
     "@deepseek-ai/dsh-brand": "workspace:*",
@@ -68,7 +68,7 @@
     "@deepseek-ai/dsh-timeout": "workspace:*",
     "@deepseek-ai/dsh-tool-testkit": "workspace:*",
     "@deepseek-ai/dsh-tools": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis-plugin-loader": {
