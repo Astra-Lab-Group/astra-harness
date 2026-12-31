@@ -44,7 +44,7 @@
   "dependencies": {
     "@deepseek-ai/schemastery": "workspace:~",
     "@astra-lab-group/astra-dsh-vault": "0.1.0-alpha.7",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.16"
   },
   "devDependencies": {
     "@deepseek-ai/dsh-agent": "workspace:*",

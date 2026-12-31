@@ -39,7 +39,7 @@
   "dependencies": {
     "@deepseek-ai/schemastery": "workspace:~",
     "zod": "4.6.6",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.16"
   },
   "files": [
     "locale/*.json",

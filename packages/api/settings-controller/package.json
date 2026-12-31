@@ -61,7 +61,7 @@
     "@astra-lab-group/astra-dsh-session": "0.1.0-alpha.8",
     "@deepseek-ai/dsh-settings": "workspace:*",
     "@deepseek-ai/dsh-typert-protocol": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.16"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "workspace:~",
@@ -71,6 +71,6 @@
     "@astra-lab-group/astra-dsh-session": "0.1.0-alpha.8",
     "@deepseek-ai/dsh-settings": "workspace:*",
     "@deepseek-ai/dsh-typert-protocol": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.15"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.16"
   }
 }
