@@ -24,7 +24,7 @@ describe('McpTemplateBinding', () => {
   beforeEach(async () => {
     ctx = new Context()
     providerFiber = await ctx.plugin(TestCredentials)
-    provider = ctx.credentials as unknown as TestCredentials
+    provider = ctx.agentCredentials as unknown as TestCredentials
     provider.values.set(ref, 'first-token')
   })
 

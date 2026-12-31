@@ -93,7 +93,7 @@ interface MemoryCredentials {
 }
 
 /**
- * Mount the fixture as `ctx.credentials`. The agent domain has no record half,
+ * Mount the fixture as `ctx.agentCredentials`. The agent domain has no record half,
  * so the fixture has none either.
  * @param ctx - registrant context.
  */
@@ -112,16 +112,16 @@ function MemoryCredentials(ctx: Context): void {
     },
     set(ref: CredentialRef, value: string): Promise<void> {
       this.values.set(String(ref), value)
-      ctx.emit('credentials/reference-updated', ref)
+      ctx.emit('agentCredentials/reference-updated', ref)
       return Promise.resolve()
     },
     unset(ref: CredentialRef): Promise<void> {
       this.values.delete(String(ref))
-      ctx.emit('credentials/reference-updated', ref)
+      ctx.emit('agentCredentials/reference-updated', ref)
       return Promise.resolve()
     },
   }
-  ctx.provide('credentials', fixture as unknown as CredentialService)
+  ctx.provide('agentCredentials', fixture as unknown as CredentialService)
 }
 
 // Typed views of vitest's asymmetric matchers: their `any` return would
@@ -156,7 +156,7 @@ async function mountWorld(options?: {
   let credentials: MemoryCredentials | undefined
   if (options?.withCredentials === true) {
     await ctx.plugin(MemoryCredentials)
-    credentials = ctx.get('credentials') as unknown as MemoryCredentials
+    credentials = ctx.get('agentCredentials') as unknown as MemoryCredentials
   }
   const events: Array<{ name: string; status: McpManagedServerStatus }> = []
   ctx.on('mcp-manager/status', (name, status) => { events.push({ name, status }) })

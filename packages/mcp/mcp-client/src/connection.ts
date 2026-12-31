@@ -274,7 +274,7 @@ export function startConnection(ctx: Context, config: Config, policy: ResolvedRe
   }
 
   if (binding.refs.size > 0) {
-    ctx.on('credentials/reference-updated', (ref) => {
+    ctx.on('agentCredentials/reference-updated', (ref) => {
       if (binding.refs.has(String(ref))) requestCredentialRefresh()
     })
   }

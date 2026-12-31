@@ -213,7 +213,7 @@ describe('reconnect supervisor', () => {
   it('redacts resolved credentials from tool and resource failures when template expansion is enabled', async () => {
     await ctx.plugin(McpResources)
     await ctx.plugin(TestCredentials)
-    ;(ctx.credentials as unknown as TestCredentials).values.set('MCP_TOKEN', 'private-token')
+    ;(ctx.agentCredentials as unknown as TestCredentials).values.set('MCP_TOKEN', 'private-token')
     const config = { ...stdioConfig({ enabled: false }), env: { TOKEN: '${credential:MCP_TOKEN}' }, expandTemplates: true }
     const handle = startConnection(ctx, config, resolveReconnectPolicy(config.reconnect, 'test'), new McpStatusCell(() => {}))
     try {
@@ -240,7 +240,7 @@ describe('reconnect supervisor', () => {
 
   it.each([true, false])('reports MCP tool error text for expandTemplates=%s, redacting resolved values', async (expandTemplates) => {
     await ctx.plugin(TestCredentials)
-    ;(ctx.credentials as unknown as TestCredentials).values.set('MCP_TOKEN', 'test-secret')
+    ;(ctx.agentCredentials as unknown as TestCredentials).values.set('MCP_TOKEN', 'test-secret')
     const config = { ...stdioConfig({ enabled: false }), env: { TOKEN: '${credential:MCP_TOKEN}' }, expandTemplates }
     const handle = startConnection(ctx, config, resolveReconnectPolicy(config.reconnect, 'test'), new McpStatusCell(() => {}))
     try {

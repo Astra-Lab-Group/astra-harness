@@ -21,7 +21,7 @@ export interface TestCredentials {
 }
 
 /**
- * Mount the fixture as `ctx.credentials`.
+ * Mount the fixture as `ctx.agentCredentials`.
  * @param ctx - registrant context.
  */
 export function TestCredentials(ctx: Context): void {
@@ -42,5 +42,5 @@ export function TestCredentials(ctx: Context): void {
     },
   }
 
-  ctx.provide('credentials', fixture as unknown as CredentialService)
+  ctx.provide('agentCredentials', fixture as unknown as CredentialService)
 }

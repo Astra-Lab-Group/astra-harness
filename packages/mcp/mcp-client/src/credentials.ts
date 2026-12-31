@@ -20,7 +20,7 @@ export class McpTemplateBinding {
     this.refs = new Set(config.expandTemplates ? strings.flatMap(credentialRefsIn) : [])
     if (config.expandTemplates) {
       for (const value of strings) assertTemplateSyntax(value, `mcp-client(${config.serverName})`)
-      if (this.refs.size > 0 && ctx.get('credentials') === undefined) {
+      if (this.refs.size > 0 && ctx.get('agentCredentials') === undefined) {
         throw new McpLocalError('MCP credential templates require a credentials provider')
       }
     }
@@ -59,7 +59,7 @@ export class McpTemplateBinding {
     const credential = (ref: string): Promise<string | undefined> => {
       let value = values.get(ref)
       if (value === undefined) {
-        const provider = this.ctx.get('credentials')
+        const provider = this.ctx.get('agentCredentials')
         if (provider === undefined) throw new McpLocalError('MCP credential templates require a credentials provider')
         value = provider.resolve(ref as CredentialRef).then((result) => {
           if (result !== undefined && result.value !== '') this.secrets.add(result.value).add(encodeURIComponent(result.value))
