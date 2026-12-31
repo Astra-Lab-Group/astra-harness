@@ -128,13 +128,12 @@ The distribution ships packages the upstream does not, replaces some upstream pa
 | `@astra-lab-group/astra-dsh-approval` | new (approval decision chain) | — | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
 | `@astra-lab-group/astra-dsh-sandbox` | new (OS sandbox backend) | — | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
 | `@astra-lab-group/astra-dsh-ui-theme` | internal (desktop theme) | — | `packages/astra/ui-theme` | in-tree by design |
-| `astra-dsh-credentials-keepassxc` | new (vault backend) | — | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
-| `@astra-lab-group/astra-dsh-session` | **fork** (core session) | `@deepseek-ai/dsh-session` | repo `docs/design/main.md` | published `0.1.0-alpha.5` |
-| `astra-dsh-keyring` | new (harness credential domain) | — | pending | planned, 0.1.0 |
+| `@astra-lab-group/astra-dsh-vault` | new (vault seam: backend contract, hub, built-in local backend) | — | repo `docs/design/main.md` | published `0.1.0-alpha.7` |
+| `@astra-lab-group/astra-dsh-vault-keepassxc` | new (vault backend) | — | repo `docs/design/main.md` | published `0.1.0-alpha.7` |
+| `@astra-lab-group/astra-dsh-keyring` | new (harness credential domain) | — | repo `docs/design/main.md` | published `0.1.0-alpha.13` |
+| `@astra-lab-group/astra-dsh-session` | **fork** (core session) | `@deepseek-ai/dsh-session` | repo `docs/design/main.md` | published `0.1.0-alpha.9` |
 | `@astra-lab-group/astra-dsh-session-query` | **fork** (query service) | `@deepseek-ai/dsh-session-query` | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
-| `@astra-lab-group/astra-dsh-credentials` | **fork** (credential seam + local layers) | `@deepseek-ai/dsh-credentials` | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
-| `astra-dsh-credentials-local` | **fork** (local credential store) | `@deepseek-ai/dsh-credentials-local` | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
-| `astra-dsh-credentials-vault-entry` | new (credentials composition entry) | — | repo `docs/design/main.md` | published `0.1.0-alpha.2` |
+| `@astra-lab-group/astra-dsh-credentials` | **fork** (agent credential domain) | `@deepseek-ai/dsh-credentials` | repo `docs/design/main.md` | published `0.1.0-alpha.10` |
 
 A replacement is not mounted alongside its upstream counterpart: the profile declares the replacement and drops the upstream package. A fork is defined in "Forked packages" above.
 

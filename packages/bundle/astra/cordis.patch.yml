@@ -34,8 +34,11 @@
     # Credential domains. New capabilities, so they mount in this layer rather
     # than in base: the vault hub owns the medium and the bootstrap secrets that
     # unlock a backend; the keyring is the harness domain over it (LLM keys,
-    # OAuth grants, device records). The credentials service — the agent domain
-    # the credential tool reads — replaces the upstream row disabled above.
+    # OAuth grants, device records) and it also answers the upstream
+    # `credentials` service name, so an upstream consumer that injects
+    # `credentials` reaches the keyring with no fork of its own. The agent
+    # domain — the one the credential tool reads — mounts under its own service
+    # name, `agentCredentials`, and never claims `credentials`.
     - id: vault
       name: '@astra-lab-group/astra-dsh-vault/plugin'
 
@@ -44,9 +47,10 @@
       config:
         backend: local
 
-    # Our session fork (adds rewind) and the credentials service. Both carry
-    # the Cordis service name the upstream row they replace provides, which is
-    # why those rows are disabled above.
+    # Our session fork (adds rewind) and the agent credential domain. The
+    # session fork carries the Cordis service name the upstream row it replaces
+    # provides, which is why that row is disabled above; the agent domain
+    # answers `agentCredentials`, a name no upstream row claims.
     - id: astra-session
       name: '@astra-lab-group/astra-dsh-session'
 
@@ -101,12 +105,13 @@
       name: '@astra-lab-group/astra-dsh-access'
 
     # ── Capabilities every harness instance needs ──────────────────────────
-    # MCP: the standard way an agent reaches external tool services. Upstream
-    # ships the client and manager but mounts neither in base, so a distribution
-    # that expects MCP users must provide them.
-    - id: mcp-client
-      name: '@deepseek-ai/dsh-mcp-client'
-
+    # MCP: `mcp-manager` (owned by the web-app layer) imports
+    # `@deepseek-ai/dsh-mcp-client` itself and creates one instance per
+    # configured server, passing that server's transport config. A bundle row
+    # cannot mount it: the plugin's Config is a union that requires
+    # `transport`, `serverName` and either `command` or `url`, so a row with no
+    # config fails validation and takes the whole client graph down with it.
+    #
     # `mcp-manager` and `schedule` are deliberately NOT declared here. Both are
     # owned by `@deepseek-ai/dsh-web-app`, which declares `mcp-manager` with
     # `inject: [credentials]`. A bundle row is keyed by id and the later layer

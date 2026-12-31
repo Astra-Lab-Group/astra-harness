@@ -1118,5 +1118,5 @@ members:
     version: 0.2.2-rc.3
     directory: packages/deliverables/workspace-changes
   astra-harness:
-    version: 0.1.0-alpha.4
+    version: 0.1.0-alpha.5
     directory: packages/bundle/astra

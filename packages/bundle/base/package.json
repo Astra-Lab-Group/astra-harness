@@ -135,7 +135,7 @@
     "@deepseek-ai/dsh-web-search-deepseek": "workspace:*",
     "@deepseek-ai/dsh-workflow-ptc": "workspace:*",
     "@deepseek-ai/dsh-working-directory": "workspace:*",
-    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.9"
+    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "workspace:~"

@@ -28,9 +28,9 @@ overrides:
   # Aliased to the scoped package so one Session type lands in the tree, not two.
   astra-dsh-session: npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.8
   '@astra-lab-group/astra-dsh-session-query': 0.1.0-alpha.4
-  '@astra-lab-group/astra-dsh-credentials': 0.1.0-alpha.9
+  '@astra-lab-group/astra-dsh-credentials': 0.1.0-alpha.11
   '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7
-  '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.12
+  '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.14
   '@astra-lab-group/astra-dsh-access': 0.1.0-alpha.3
   'extract-zip>yauzl': '3.4.0'
   '@deepseek-ai/cosmokit': 'link:vendor/cosmokit'
@@ -148,17 +148,17 @@ minimumReleaseAgeExclude:
   # Stagehand 4.4.0 carries the reviewed zod 4.6.6 pin; install it without the release-age wait.
   - '@browserbasehq/stagehand@4.4.0'
   - '@astra-lab-group/astra-norma-core@0.1.0'
-  - '@astra-lab-group/astra-norma-dsh@0.1.0'
-  - '@astra-lab-group/astra-dsh-util-sexp@0.1.0-alpha.2'
-  - '@astra-lab-group/astra-dsh-protocol-host@0.1.0-alpha.2'
+  - '@astra-lab-group/astra-norma-dsh@0.1.0 || 0.1.1'
+  - '@astra-lab-group/astra-dsh-util-sexp@0.1.0-alpha.2 || 0.1.0-alpha.3'
+  - '@astra-lab-group/astra-dsh-protocol-host@0.1.0-alpha.2 || 0.1.0-alpha.3'
   - '@astra-lab-group/astra-dsh-a2a@0.1.0-alpha.2'
-  - '@astra-lab-group/astra-dsh-constellation@0.1.0-alpha.3'
+  - '@astra-lab-group/astra-dsh-constellation@0.1.0-alpha.3 || 0.1.0-alpha.5'
   - '@astra-lab-group/astra-dsh-acp@0.1.0-alpha.3'
   - '@astra-lab-group/astra-dsh-sandbox@0.1.0-alpha.2'
   - '@astra-lab-group/astra-dsh-approval@0.1.0-alpha.2'
   - '@astra-lab-group/astra-dsh-memory@0.1.0-alpha.2'
   - '@astra-lab-group/astra-dsh-compaction@0.1.0-alpha.2 || 0.1.0-alpha.3'
-  - '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.12'
+  - '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.14'
   - '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.7'
 patchedDependencies:
   '@botiverse/oar@0.67.0': patches/@botiverse__oar@0.67.0.patch

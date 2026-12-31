@@ -128,13 +128,12 @@ dsh:
 | `@astra-lab-group/astra-dsh-approval` | 新增（审批决策链） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
 | `@astra-lab-group/astra-dsh-sandbox` | 新增（OS 沙箱后端） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
 | `@astra-lab-group/astra-dsh-ui-theme` | 内部（桌面主题） | — | `packages/astra/ui-theme` | 按设计留在树内 |
-| `astra-dsh-credentials-keepassxc` | 新增（保险库后端） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
-| `@astra-lab-group/astra-dsh-session` | **fork**（核心会话） | `@deepseek-ai/dsh-session` | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.5` |
-| `astra-dsh-keyring` | 新增（harness 凭据域） | — | 待定 | 计划中，0.1.0 |
+| `@astra-lab-group/astra-dsh-vault` | 新增（保险库缝：后端契约、hub、内置本地后端） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.7` |
+| `@astra-lab-group/astra-dsh-vault-keepassxc` | 新增（保险库后端） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.7` |
+| `@astra-lab-group/astra-dsh-keyring` | 新增（harness 凭据域） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.13` |
+| `@astra-lab-group/astra-dsh-session` | **fork**（核心会话） | `@deepseek-ai/dsh-session` | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.9` |
 | `@astra-lab-group/astra-dsh-session-query` | **fork**（检索服务） | `@deepseek-ai/dsh-session-query` | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
-| `@astra-lab-group/astra-dsh-credentials` | **fork**（凭据缝与本地层） | `@deepseek-ai/dsh-credentials` | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
-| `astra-dsh-credentials-local` | **fork**（本地凭据存储） | `@deepseek-ai/dsh-credentials-local` | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
-| `astra-dsh-credentials-vault-entry` | 新增（凭据组合条目） | — | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.2` |
+| `@astra-lab-group/astra-dsh-credentials` | **fork**（智能体凭据域） | `@deepseek-ai/dsh-credentials` | 仓库 `docs/design/main.md` | 已发布 `0.1.0-alpha.10` |
 
 替换包不与上游对应包同时挂载：profile 声明替换并移除上游包。fork 的定义见上方的 "Fork 的包"。
 

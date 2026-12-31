@@ -33,7 +33,7 @@
   "license": "MIT",
   "peerDependencies": {
     "@deepseek-ai/dsh-agent": "workspace:*",
-    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.9",
+    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11",
     "@deepseek-ai/dsh-deepseek-account": "workspace:*",
     "@deepseek-ai/dsh-launch-environment": "workspace:*",
     "@deepseek-ai/dsh-llm-deepseek": "workspace:*",
@@ -48,11 +48,11 @@
   "dependencies": {
     "@deepseek-ai/schemastery": "workspace:~",
     "@astra-lab-group/astra-dsh-vault": "0.1.0-alpha.7",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.12"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
   },
   "devDependencies": {
     "@deepseek-ai/dsh-agent": "workspace:*",
-    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.9",
+    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11",
     "@deepseek-ai/dsh-deepseek-account": "workspace:*",
     "@deepseek-ai/dsh-launch-environment": "workspace:*",
     "@deepseek-ai/dsh-llm-deepseek": "workspace:*",

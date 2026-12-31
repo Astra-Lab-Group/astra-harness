@@ -76,7 +76,7 @@
     "@deepseek-ai/dsh-client-file-upload": "workspace:*",
     "@deepseek-ai/dsh-commands": "workspace:*",
     "@deepseek-ai/dsh-cordis-host-runner": "workspace:*",
-    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.9",
+    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11",
     "@deepseek-ai/dsh-file-reference": "workspace:*",
     "@deepseek-ai/dsh-goal": "workspace:*",
     "@deepseek-ai/dsh-host-plugin-inventory": "workspace:*",
@@ -106,6 +106,6 @@
     "@deepseek-ai/dsh-agent-team": "workspace:*",
     "@deepseek-ai/dsh-client-ui-trajectory": "workspace:*",
     "@deepseek-ai/dsh-web": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.12"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
   }
 }

@@ -51,7 +51,7 @@
     "purge:latest": "tsx scripts/upload-target.ts --latest --purge-only"
   },
   "dependencies": {
-    "@astra-lab-group/astra-dsh-util-sexp": "0.1.0-alpha.2",
+    "@astra-lab-group/astra-dsh-util-sexp": "0.1.0-alpha.3",
     "@deepseek-ai/cordis": "workspace:~",
     "@deepseek-ai/dsh-api-gateway": "workspace:*",
     "electron-updater": "^6.8.9",

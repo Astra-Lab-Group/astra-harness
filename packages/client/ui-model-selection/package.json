@@ -67,7 +67,7 @@
     "@deepseek-ai/dsh-client-ui-session": "workspace:*",
     "clsx": "^2.1.1",
     "@deepseek-ai/dsh-client-product-analytics": "workspace:*",
-    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.12"
+    "@astra-lab-group/astra-dsh-keyring": "0.1.0-alpha.14"
   },
   "files": [
     "locale/*.json",

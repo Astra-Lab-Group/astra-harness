@@ -40,7 +40,7 @@ function parsePatch(path: string): Patch[] {
 /** Upstream row id -> the package this bundle mounts in its place. */
 const REPLACED: Readonly<Record<string, string>> = {
   session: '@astra-lab-group/astra-dsh-session',
-  credentials: '@astra-lab-group/astra-dsh-credentials/plugin',
+  credentials: '@astra-lab-group/astra-dsh-keyring/plugin',
   sandbox: '@astra-lab-group/astra-dsh-sandbox/plugin',
   'compaction-basic': '@astra-lab-group/astra-dsh-compaction',
 }

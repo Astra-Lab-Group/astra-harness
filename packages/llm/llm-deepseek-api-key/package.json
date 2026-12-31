@@ -36,7 +36,7 @@
     "@deepseek-ai/dsh-llm": "workspace:*",
     "@deepseek-ai/dsh-llm-deepseek": "workspace:*",
     "@deepseek-ai/dsh-launch-environment": "workspace:*",
-    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.9",
+    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11",
     "@deepseek-ai/cordis-plugin-loader": "workspace:~"
   },
   "devDependencies": {
@@ -44,7 +44,7 @@
     "@deepseek-ai/dsh-llm": "workspace:*",
     "@deepseek-ai/dsh-llm-deepseek": "workspace:*",
     "@deepseek-ai/dsh-launch-environment": "workspace:*",
-    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.9",
+    "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11",
     "@deepseek-ai/cordis-plugin-loader": "workspace:~"
   },
   "peerDependenciesMeta": {
