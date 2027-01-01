@@ -37,6 +37,42 @@
       ]
     },
     {
+      "name": "@astra-lab-group/astra-dsh-credentials",
+      "version": "0.1.5-rc.2",
+      "installations": [
+        {
+          "location": "node_modules/@astra-lab-group/astra-dsh-credentials",
+          "direct": false,
+          "optional": false,
+          "peer": false
+        }
+      ]
+    },
+    {
+      "name": "@astra-lab-group/astra-dsh-session",
+      "version": "0.1.5-rc.2",
+      "installations": [
+        {
+          "location": "node_modules/@astra-lab-group/astra-dsh-session",
+          "direct": false,
+          "optional": false,
+          "peer": false
+        }
+      ]
+    },
+    {
+      "name": "@astra-lab-group/astra-dsh-session-query",
+      "version": "0.1.5-rc.2",
+      "installations": [
+        {
+          "location": "node_modules/@astra-lab-group/astra-dsh-session-query",
+          "direct": false,
+          "optional": false,
+          "peer": true
+        }
+      ]
+    },
+    {
       "name": "@astra-lab-group/astra-dsh-ui-theme",
       "version": "0.1.5-rc.2",
       "installations": [
@@ -5029,18 +5065,6 @@
       ]
     },
     {
-      "name": "@astra-lab-group/astra-dsh-credentials",
-      "version": "0.1.5-rc.2",
-      "installations": [
-        {
-          "location": "node_modules/@astra-lab-group/astra-dsh-credentials",
-          "direct": false,
-          "optional": false,
-          "peer": false
-        }
-      ]
-    },
-    {
       "name": "astra-dsh-credentials-local",
       "version": "0.1.5-rc.2",
       "installations": [
@@ -5049,30 +5073,6 @@
           "direct": false,
           "optional": false,
           "peer": false
-        }
-      ]
-    },
-    {
-      "name": "@astra-lab-group/astra-dsh-session",
-      "version": "0.1.5-rc.2",
-      "installations": [
-        {
-          "location": "node_modules/@astra-lab-group/astra-dsh-session",
-          "direct": false,
-          "optional": false,
-          "peer": false
-        }
-      ]
-    },
-    {
-      "name": "@astra-lab-group/astra-dsh-session-query",
-      "version": "0.1.5-rc.2",
-      "installations": [
-        {
-          "location": "node_modules/@astra-lab-group/astra-dsh-session-query",
-          "direct": false,
-          "optional": false,
-          "peer": true
         }
       ]
     },
