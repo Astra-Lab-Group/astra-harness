@@ -260,6 +260,21 @@ describe('release pack CLI', () => {
     }
   }, 120_000)
 
+  it('packs a member whose name the workspace root also declares exactly once', async () => {
+    const root = fixture()
+    // The root manifest is never a release member, but `pnpm pack --filter` matches on
+    // name: a root that shares a member's name would be packed next to it as well.
+    write(join(root, 'package.json'), JSON.stringify({ name: '@deepseek-ai/alpha', private: true, version: '9.9.9' }))
+    packageFixture(root, 'vendor/alpha', '@deepseek-ai/alpha')
+    const family = releaseFamily('vendor')
+    const [member] = family.publishOrder(family.members(root)).order
+
+    const result = await runPack(root, ['--concurrency', '2'])
+
+    expect(result.status, result.stderr).toBe(0)
+    expect(readdirSync(join(root, 'packed')).sort()).toEqual([tarballName(member!), PUBLISH_ORDER_FILE].sort())
+  })
+
   it('does not broaden an empty parallel family to the whole workspace', async () => {
     const root = fixture()
     packageFixture(root, 'vendor/private', '@deepseek-ai/private', { private: true })

@@ -471,15 +471,14 @@ export async function packageTarget(
         : ['run', 'release:pack', '--family', 'dsh']),
       '--out', buildPaths.packedDsh, ...packArguments,
     ], buildEnv, REPOSITORY_ROOT)
-    // The distribution's own packages ship inside the application. They are a
-    // separate release family, so they are packed into the same runtime tree.
-    if (!invocation.unsigned) {
-      await executePreparation(
-        ['run', 'release:pack', '--family', 'ah', '--out', buildPaths.packedDsh, ...packArguments],
-        buildEnv,
-        REPOSITORY_ROOT,
-      )
-    }
+    // The distribution bundle ships inside the application in both signing
+    // modes. It is packed on its own rather than through the ah family: that
+    // family re-packs every dsh member into the same directory (clearing the
+    // tarballs the dsh family just wrote) and its manifest check needs
+    // AH_RELEASE, which desktop packaging has no reason to carry.
+    await executePreparation([
+      '--dir', 'packages/bundle/astra', 'pack', '--pack-destination', buildPaths.packedDsh,
+    ], buildEnv, REPOSITORY_ROOT)
     await executePreparation([
       '--dir',
       'apps/desktop-host',

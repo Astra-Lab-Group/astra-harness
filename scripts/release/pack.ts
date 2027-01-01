@@ -60,7 +60,10 @@ async function packMembers(
     'pack',
     '--recursive',
     `--workspace-concurrency=${String(concurrency)}`,
-    ...members.map(member => `--filter=${member.name}`),
+    // Select by directory, not by name: the workspace root manifest is named
+    // `astra-harness` too, so a name filter matches both it and the bundle and
+    // packs the same package twice at two versions.
+    ...members.map(member => `--filter=./${member.directory}`),
     '--pack-destination', destination,
   ])
   await runConcurrent(invocation.command, invocation.args)

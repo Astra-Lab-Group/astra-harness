@@ -141,8 +141,10 @@ it.each([undefined, '2'])('uses bounded Windows packing while retaining signing 
   const settings = workers === undefined ? environment : { ...environment, DSH_DESKTOP_WINDOWS_PACK_CONCURRENCY: workers }
   await packageTarget(parseDesktopPackageInvocation(['win-x64'], 'win32', 'x64'), settings, run)
   const packs = stages.filter(stage => stage.startsWith('run release:pack'))
-  expect(packs).toHaveLength(3)
+  expect(packs).toHaveLength(2)
   for (const stage of packs) expect(stage).toContain(`--concurrency ${workers ?? '4'}`)
+  // The distribution bundle ships in both signing modes, packed on its own.
+  expect(stages.some(stage => stage.startsWith('--dir packages/bundle/astra pack'))).toBe(true)
   expect(stages).toContain('preflight:windows-signing')
   expect(stages).toContain('run sign:primary-runtime --dsh')
   expect(stages.at(-1)).toBe('exec tsx scripts/smoke-packaged-runtime.ts')
@@ -314,7 +316,7 @@ it.each([undefined, '2'])('passes macOS pack concurrency %s only to workspace pa
   }, run)
   const calls = run.run.mock.calls
   const packs = calls.filter(call => call[0].startsWith('run release:pack'))
-  expect(packs).toHaveLength(3)
+  expect(packs).toHaveLength(2)
   for (const call of packs) expect(call[2].slice(-2)).toEqual(['--concurrency', concurrency ?? '4'])
   for (const call of calls) {
     expect(call[3].env.HTTP_PROXY).toBe(/^run prepare:(?:runtime|dsh)$/u.test(call[0]) ? 'http://downloads.example:8080' : undefined)

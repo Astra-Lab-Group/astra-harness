@@ -16,7 +16,7 @@ import { createHash, randomUUID } from 'node:crypto'
 import { createReadStream, existsSync, globSync, readFileSync, statSync } from 'node:fs'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { createServer, type Server, type ServerResponse } from 'node:http'
-import { join, resolve } from 'node:path'
+import { join, relative, resolve } from 'node:path'
 import { execa } from 'execa'
 import yaml from 'js-yaml'
 import semver from 'semver'
@@ -366,7 +366,9 @@ export async function packBundleArtifacts(options: {
   await mkdir(destination, { recursive: true })
   const invocation = pnpmInvocationFor([
     'pack', '--recursive', `--workspace-concurrency=${String(Math.min(4, members.length))}`,
-    ...members.map(member => `--filter=${member.name}`), '--pack-destination', destination,
+    // Directory selectors, not names: the workspace root manifest is also named
+    // `astra-harness`, so a name filter matches it as well and packs the bundle twice.
+    ...members.map(member => `--filter=./${relative(root, member.directory)}`), '--pack-destination', destination,
   ])
   let result
   try {
