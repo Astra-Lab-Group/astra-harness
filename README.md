@@ -52,9 +52,7 @@ Review the [safety notice](SAFETY.md) before running the project.
 
 ## Run
 
-The distribution bundle is published to npm as `astra-harness` on its prerelease
-line (`next`), and each distribution release is a tag `ah-v<version>`. Install it
-with `dsh plugin add astra-harness`, or run from a checkout.
+The distribution bundle is published to npm as `astra-harness` on its prerelease line (`next`), and each distribution release is a tag `ah-v<version>`. Install it with `dsh plugin add astra-harness`, or run from a checkout.
 
 ### Run from source
 

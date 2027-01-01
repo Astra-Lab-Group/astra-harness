@@ -6,10 +6,7 @@ Status: draft
 
 ## Scope
 
-This document fixes **which domain holds which secret**, what a vault backend
-must implement, and what happens when a backend cannot deliver. It also records
-why the split exists, because upstream's single service name is what it departs
-from.
+This document fixes **which domain holds which secret**, what a vault backend must implement, and what happens when a backend cannot deliver. It also records why the split exists, because upstream's single service name is what it departs from.
 
 ## The split: who reads the secret
 
@@ -20,33 +17,17 @@ One rule decides every placement: **who reads the value**.
 | the harness itself, on its own behalf | `@astra-lab-group/astra-dsh-keyring` | `ctx.keyring` (also answers `ctx.credentials`) | an OAuth grant, a browser-session signing secret, a provider API key, a backend's master password |
 | an agent, on behalf of a model | `@astra-lab-group/astra-dsh-credentials` | `ctx.agentCredentials` | the credentials a model asks for by name through the `credential` tool |
 
-No component running on behalf of a model reads the keyring, and no harness
-subsystem reads the agent domain. A model that could read a harness grant could
-use it as its own, which is the whole reason the split exists.
+No component running on behalf of a model reads the keyring, and no harness subsystem reads the agent domain. A model that could read a harness grant could use it as its own, which is the whole reason the split exists.
 
-The keyring answers two names on purpose. Upstream ships one service,
-`credentials`, and every consumer of it is a harness subsystem, so those
-consumers inject `credentials`. The keyring is provided under that name as
-well as `keyring` — the same instance, so an upstream consumer reaches the
-harness domain with no fork of its own. The agent domain therefore cannot claim
-`credentials`; it mounts as `agentCredentials`, a name no upstream row uses.
+The keyring answers two names on purpose. Upstream ships one service, `credentials`, and every consumer of it is a harness subsystem, so those consumers inject `credentials`. The keyring is provided under that name as well as `keyring` — the same instance, so an upstream consumer reaches the harness domain with no fork of its own. The agent domain therefore cannot claim `credentials`; it mounts as `agentCredentials`, a name no upstream row uses.
 
 ## What upstream provides, and what it does not
 
-Upstream ships one service, `dsh-credentials`, declaring two key spaces:
-`CredentialRef` ("what is behind this environment-variable name") and
-`CredentialKey` ("what credential does this plugin hold for this id"). Its
-shipped provider `dsh-credentials-local` implements both over four ambient
-layers.
+Upstream ships one service, `dsh-credentials`, declaring two key spaces: `CredentialRef` ("what is behind this environment-variable name") and `CredentialKey` ("what credential does this plugin hold for this id"). Its shipped provider `dsh-credentials-local` implements both over four ambient layers.
 
-Both spaces describe **the harness's own** secrets, because upstream has one
-service and every consumer of it is a harness subsystem. This distribution
-splits them: the reference space stays in the agent domain, and the record
-space belongs to the keyring.
+Both spaces describe **the harness's own** secrets, because upstream has one service and every consumer of it is a harness subsystem. This distribution splits them: the reference space stays in the agent domain, and the record space belongs to the keyring.
 
-The seam's semantics — per-operation resolution, "an empty stored value is
-absent everywhere", `CredentialInfo` being safe for configuration surfaces —
-are upstream's and are not restated here.
+The seam's semantics — per-operation resolution, "an empty stored value is absent everywhere", `CredentialInfo` being safe for configuration surfaces — are upstream's and are not restated here.
 
 ## The two domains
 
@@ -56,19 +37,14 @@ are upstream's and are not restated here.
 | `@astra-lab-group/astra-dsh-keyring` | the harness domain: entries and records, addressed so neither can read the other's payload |
 | `@astra-lab-group/astra-dsh-credentials` | the agent domain: references only, plus the `credential` tool |
 
-Both domains name a backend on the hub. A deployment may point them at the same
-medium — a backend is a medium, and one store holding both is the ordinary case
-— and each domain's namespace prefix is what keeps them apart there:
+Both domains name a backend on the hub. A deployment may point them at the same medium — a backend is a medium, and one store holding both is the ordinary case — and each domain's namespace prefix is what keeps them apart there:
 
 | domain | entry namespace | record namespace |
 |:--|:--|:--|
 | keyring | `harness:<name>` | `record:<scope>/<id>` |
 | credentials | `agent:<ref>` | — (no record space) |
 
-The agent domain has no record space on purpose. A record is a structured value
-an owning plugin writes and reads back (an OAuth grant, a token refresh), and
-every such owner in this harness is a subsystem of the harness. An agent asks
-for a value by name and receives it; it does not hold a structured grant.
+The agent domain has no record space on purpose. A record is a structured value an owning plugin writes and reads back (an OAuth grant, a token refresh), and every such owner in this harness is a subsystem of the harness. An agent asks for a value by name and receives it; it does not hold a structured grant.
 
 ## The extension point
 
@@ -97,10 +73,7 @@ interface VaultBackend {
 }
 ```
 
-The backend receives the **namespaced** name (`agent:GITHUB_PAT`,
-`record:llm-pi-ai/anthropic`, `harness:model.api-key`) and does not interpret
-it: the namespace is the domain's, and a backend that learned the prefixes
-would be a backend that knew which domain was asking.
+The backend receives the **namespaced** name (`agent:GITHUB_PAT`, `record:llm-pi-ai/anthropic`, `harness:model.api-key`) and does not interpret it: the namespace is the domain's, and a backend that learned the prefixes would be a backend that knew which domain was asking.
 
 ## Field kinds and value shapes
 
@@ -113,8 +86,7 @@ The seam passes a generic vocabulary; the backend maps it to its own tool:
 | `attachment` | a named binary attachment | **path** of an exported temp file (0600) |
 | `totp` | a one-time password computed at resolve time | string |
 
-A capability the backend lacks is `false` in its matrix; a composition that
-requests it fails at load. Backends declare, the seam never assumes.
+A capability the backend lacks is `false` in its matrix; a composition that requests it fails at load. Backends declare, the seam never assumes.
 
 ## Who owns what
 
@@ -125,10 +97,7 @@ requests it fails at load. Backends declare, the seam never assumes.
 | unlock strategy, seed attribute names, session lifetime, staleness | the backend |
 | hot-update intent ("a change reaches the next operation") | the backend, stated in its contract |
 
-The hot-update rule is restated per backend rather than enforced globally: a
-KeePass backend may stat the database file and re-read on change, another may
-refetch per call — both satisfy the intent, and each contract says which it
-does.
+The hot-update rule is restated per backend rather than enforced globally: a KeePass backend may stat the database file and re-read on change, another may refetch per call — both satisfy the intent, and each contract says which it does.
 
 ## Failure semantics
 
@@ -143,13 +112,10 @@ A failed unlock never blocks startup and never surfaces a value.
 
 ## Non-goals
 
-- **No record space in the agent domain.** Records belong to the harness
-  keyring; see the split above.
+- **No record space in the agent domain.** Records belong to the harness keyring; see the split above.
 - **No passkey support.** Every CLI surveyed can store but not read passkeys.
 - **No plain-text caching on disk.** Values live in memory and in the vault.
 
 ## Removal condition
 
-Fold this document into `@astra-lab-group/astra-dsh-vault`'s own contract when
-the vault seam has a stable published shape and the split is recorded in the
-domains' own READMEs.
+Fold this document into `@astra-lab-group/astra-dsh-vault`'s own contract when the vault seam has a stable published shape and the split is recorded in the domains' own READMEs.
