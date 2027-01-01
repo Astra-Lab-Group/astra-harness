@@ -17,7 +17,7 @@ overrides:
   astra-dsh-session: npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.9
   '@astra-lab-group/astra-dsh-session-query': 0.1.0-alpha.4
   '@astra-lab-group/astra-dsh-credentials': 0.1.0-alpha.11
-  '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7
+  '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.8
   '@astra-lab-group/astra-dsh-keyring': 0.1.0-alpha.16
   '@astra-lab-group/astra-dsh-access': 0.1.0-alpha.3
   extract-zip>yauzl: 3.4.0
@@ -71,10 +71,10 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/dsh-action-cards':
         specifier: workspace:*
         version: link:packages/experimental/action-cards
@@ -612,7 +612,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(244d64f0c60f62f56850a2b32b34139b)
+        version: 0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-title@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection))(@deepseek-ai/dsh-tool-todo@packages+todo+tool-todo)
       '@deepseek-ai/dsh-acp':
         specifier: workspace:*
         version: link:../../packages/acp/acp
@@ -1388,8 +1388,8 @@ importers:
         specifier: 0.1.0-alpha.16
         version: 0.1.0-alpha.16(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/dsh-api-remote-access':
         specifier: workspace:*
         version: link:../remote-access
@@ -2503,20 +2503,20 @@ importers:
   packages/bundle/astra:
     dependencies:
       '@astra-lab-group/astra-dsh-a2a':
-        specifier: 0.1.0-alpha.2
-        version: 0.1.0-alpha.2(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.3
+        version: 0.1.0-alpha.3(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-access':
         specifier: 0.1.0-alpha.3
         version: 0.1.0-alpha.3
       '@astra-lab-group/astra-dsh-acp':
-        specifier: 0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-timeout@packages+util+timeout)(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)(zod@4.6.6)
+        specifier: 0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-timeout@packages+util+timeout)(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)(zod@4.6.6)
       '@astra-lab-group/astra-dsh-approval':
         specifier: 0.1.0-alpha.2
         version: 0.1.0-alpha.2
       '@astra-lab-group/astra-dsh-compaction':
-        specifier: 0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))
+        specifier: 0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))
       '@astra-lab-group/astra-dsh-constellation':
         specifier: 0.1.0-alpha.5
         version: 0.1.0-alpha.5
@@ -2542,8 +2542,8 @@ importers:
         specifier: 0.1.0-alpha.9
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-norma-dsh':
         specifier: ^0.1.1
         version: 0.1.1
@@ -2556,6 +2556,9 @@ importers:
       '@deepseek-ai/dsh-schedule':
         specifier: workspace:*
         version: link:../../schedule/schedule
+      '@deepseek-ai/dsh-session':
+        specifier: npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.9
+        version: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
       '@deepseek-ai/dsh-tool-session-query':
         specifier: workspace:*
         version: link:../../experimental/tool-session-query
@@ -2898,7 +2901,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/cordis-plugin-loader':
         specifier: workspace:~
         version: link:../../../vendor/loader
@@ -4606,7 +4609,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/dsh-agent':
         specifier: link:../../core/agent
         version: link:../../core/agent
@@ -8387,8 +8390,8 @@ importers:
   packages/credentials/deepseek-account:
     dependencies:
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -9331,7 +9334,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/dsh-agent-loop-testkit':
         specifier: workspace:*
         version: link:../../test-support/agent-loop-testkit
@@ -11687,7 +11690,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(effde10884ca727ef19abbc6c4368889)
+        version: 0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-persistence@packages+session+session-persistence)(@deepseek-ai/dsh-session-projection-cache@packages+session+session-projection-cache)(@deepseek-ai/dsh-session-title@packages+session+session-title)(@deepseek-ai/dsh-tool-todo@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-tools@packages+core+tools))
       '@deepseek-ai/dsh-agent-loop':
         specifier: workspace:*
         version: link:../../core/agent-loop
@@ -13124,8 +13127,8 @@ importers:
         specifier: 0.1.0-alpha.16
         version: 0.1.0-alpha.16(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -13601,8 +13604,8 @@ importers:
   packages/llm/llm-deepseek:
     dependencies:
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -13778,8 +13781,8 @@ importers:
   packages/llm/llm-pi-ai:
     dependencies:
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -14953,7 +14956,7 @@ importers:
     devDependencies:
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(effde10884ca727ef19abbc6c4368889)
+        version: 0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-persistence@packages+session+session-persistence)(@deepseek-ai/dsh-session-projection-cache@packages+session+session-projection-cache)(@deepseek-ai/dsh-session-title@packages+session+session-title)(@deepseek-ai/dsh-tool-todo@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-tools@packages+core+tools))
       '@deepseek-ai/cordis-plugin-loader':
         specifier: workspace:~
         version: link:../../../vendor/loader
@@ -15023,7 +15026,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/cordis-plugin-loader':
         specifier: workspace:~
         version: link:../../../vendor/loader
@@ -16836,7 +16839,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/cordis-plugin-include':
         specifier: workspace:~
         version: link:../../../vendor/include
@@ -17333,7 +17336,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/dsh-agent-loop':
         specifier: workspace:*
         version: link:../../core/agent-loop
@@ -17453,7 +17456,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/dsh-agent-loop':
         specifier: workspace:*
         version: link:../../core/agent-loop
@@ -17502,7 +17505,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)
+        version: 0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)
       '@deepseek-ai/dsh-agent-loop':
         specifier: workspace:*
         version: link:../../core/agent-loop
@@ -18386,8 +18389,8 @@ importers:
         specifier: 0.1.0-alpha.16
         version: 0.1.0-alpha.16(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -18466,8 +18469,8 @@ importers:
         specifier: 0.1.0-alpha.16
         version: 0.1.0-alpha.16(@deepseek-ai/cordis@vendor+cordis)
       '@astra-lab-group/astra-dsh-vault':
-        specifier: 0.1.0-alpha.7
-        version: 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+        specifier: 0.1.0-alpha.8
+        version: 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis':
         specifier: link:../../../vendor/cordis
         version: link:../../../vendor/cordis
@@ -18700,7 +18703,7 @@ importers:
         version: 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@astra-lab-group/astra-dsh-session-query':
         specifier: 0.1.0-alpha.4
-        version: 0.1.0-alpha.4(c0925a0063b4f9c13d03780d4b8b703c)
+        version: 0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-persistence@packages+session+session-persistence)(@deepseek-ai/dsh-session-title@packages+session+session-title)(@deepseek-ai/dsh-tool-todo@packages+todo+tool-todo)
       '@deepseek-ai/cordis':
         specifier: link:../../vendor/cordis
         version: link:../../vendor/cordis
@@ -19500,23 +19503,23 @@ packages:
   '@asamuzakjp/nwsapi@2.3.9':
     resolution: {integrity: sha512-n8GuYSrI9bF7FFZ/SjhwevlHc8xaVlb/7HmHelnc/PZXBD2ZR49NnN9sMMuDdEGPeeRQ5d0hqlSlEpgCX3Wl0Q==}
 
-  '@astra-lab-group/astra-dsh-a2a@0.1.0-alpha.2':
-    resolution: {integrity: sha512-3nQIY3LPgljBDGumAhDBnyDqHh6Iz77u+1Jf93Mz3vIslajSsxBzkuA6TlAjcN9pKHXbEevJbXGRlp/uD1sZKg==}
+  '@astra-lab-group/astra-dsh-a2a@0.1.0-alpha.3':
+    resolution: {integrity: sha512-S+nhyd8XukQrcmhRqcNHRFlV9p1hQF9SUpK/fvnDMt1BVQQQYbD/KwWaBpzUCOVz4E478x5K4L1W+WbvkRmzAQ==}
     engines: {node: '>=22'}
 
   '@astra-lab-group/astra-dsh-access@0.1.0-alpha.3':
     resolution: {integrity: sha512-4w+GKKqriCbXvQ8uzRMkhUYcGUGZQLBE53c6fSMEO6ycZB1MMdk8SEWSnsTCmjn8MtpOrFN843SXqyykJHM2xg==}
 
-  '@astra-lab-group/astra-dsh-acp@0.1.0-alpha.3':
-    resolution: {integrity: sha512-Q28mdMhTxLiDkDpj0hrNOfiPPMZZNapHEK+e4gJRE6tcm1yiSqt07bWpg49IwD4dv/5h5vnegWIDNcT3FZNKfg==}
+  '@astra-lab-group/astra-dsh-acp@0.1.0-alpha.4':
+    resolution: {integrity: sha512-s0O+/UyqEoBQDMvFv4sO/8wrCRM92Utx2FdXk1Yxcz5vtBJeTkB2QBpowjUF6iPo0eg9xzWo8enimhZ+t69ZpA==}
 
   '@astra-lab-group/astra-dsh-approval@0.1.0-alpha.2':
     resolution: {integrity: sha512-EbET0uY0Y7yjJfWzKFnOyvxk94kl6b739T11iVQR4d3vzI2ONPSLzC8C/TXJBhld2n0dr8qOETNjeyX+LsPmLA==}
 
-  '@astra-lab-group/astra-dsh-compaction@0.1.0-alpha.3':
-    resolution: {integrity: sha512-f1oKqSzd59kZXABH04Ji1WblGmiVBvUv5qyL70HE61NMzUhTECOi92yJxBDUZX0ys/yN4g47seCb9ooVhmLREg==}
+  '@astra-lab-group/astra-dsh-compaction@0.1.0-alpha.4':
+    resolution: {integrity: sha512-GpKbZD0Lx2VS98D4PJXT47qh9qo0pWWdNUp/t+ikAs1I1lS3eoMPLGsKihe2/SjuGdhOt6fn4QL2y4PTvYPYig==}
     peerDependencies:
-      astra-dsh-session: ^0.1.0-alpha.5
+      '@astra-lab-group/astra-dsh-session': 0.1.0-alpha.9
 
   '@astra-lab-group/astra-dsh-constellation@0.1.0-alpha.5':
     resolution: {integrity: sha512-d04JW9R48MVNf8U1Xi3CMtNgW0z16/eTYADxf+D9ys74QQqBb465jFlvFLCJKL+2EDAOGsX0FWXKfSz/e84LMg==}
@@ -19533,12 +19536,6 @@ packages:
 
   '@astra-lab-group/astra-dsh-memory@0.1.0-alpha.2':
     resolution: {integrity: sha512-+6yFs+DvZfISY6A6qcQ6iY4Py0lGeHnQr4WH+wJMgZc7JO2YDqA1X42nhamJ+Z82MwXNSxjF8HXFNVDNE9P/ag==}
-
-  '@astra-lab-group/astra-dsh-protocol-host@0.1.0-alpha.2':
-    resolution: {integrity: sha512-MZWandGFzKxcfaTGlVSdZCtw4jK44RrJ8qIACU6GDfBvCuPtwK7dznT5OlqKU+eUszdVdgKHP5z8tjdCq9lfew==}
-    engines: {node: '>=22'}
-    peerDependencies:
-      '@deepseek-ai/cordis': ^4.1.0
 
   '@astra-lab-group/astra-dsh-protocol-host@0.1.0-alpha.3':
     resolution: {integrity: sha512-E82MvR4FyH8Hl8a36UVfN+RWQ+ODZf/IebFfk8wZNb8vh1QW5Jp1RKHTVqAJG4YCDVWuUZFSaLJ/GPu9eqRZfg==}
@@ -19588,8 +19585,8 @@ packages:
     resolution: {integrity: sha512-QbL7njKVfuXBxY5l6jRv4B1aX6FIxCCo0ljYzRZXhGIP4Yg/cDL11ASMkvtlovE6uR+5l/VmU263XeT631urrg==}
     engines: {node: '>=22'}
 
-  '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.7':
-    resolution: {integrity: sha512-kyyIatPO0l2byD3HOSLH+xoNDpI3DjfRzTNS7oJq66pyX+RN+dKhZFU+lfrg2ljzcOrT9idUGKniM+Uu7ZAZJw==}
+  '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.8':
+    resolution: {integrity: sha512-OWYe7w5ztk2HN7S0CLjqBJfqvN86FwoNnYB1q32PjqWmKQFlHFXkF0UmGdyUwED6Hop/drC5UtLHUwWGacAYgA==}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.1.0
 
@@ -20015,14 +20012,6 @@ packages:
       '@deepseek-ai/dsh-session': 0.2.2-rc.3
       '@deepseek-ai/dsh-timeout': 0.2.2-rc.3
 
-  '@deepseek-ai/dsh-session-projection-cache@0.2.2-rc.3':
-    resolution: {integrity: sha512-IwiA1Ij//QodSHOi9te91ImZS4IAYzR93jy53RiL/nEU39om23WXPUqBcwTsnDWQaNVWz2I/CE9yZZwSzrleQQ==}
-    peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
-      '@deepseek-ai/dsh-session': 0.2.2-rc.3
-      '@deepseek-ai/dsh-session-projection': 0.2.2-rc.3
-      '@deepseek-ai/dsh-storage-domain': 0.2.2-rc.3
-
   '@deepseek-ai/dsh-session-title@0.2.2-rc.3':
     resolution: {integrity: sha512-alOBoE7AwjVQ7YqPJCxAbnqXBnoiH0eH3/CbRZd6UzYLgSGkW/KOBjfCYLc55URUxOnqS0wC7LUM3S44U9FFdQ==}
     peerDependencies:
@@ -20032,17 +20021,6 @@ packages:
       '@deepseek-ai/dsh-llm': 0.2.2-rc.3
       '@deepseek-ai/dsh-session': 0.2.2-rc.3
       '@deepseek-ai/dsh-session-projection': 0.2.2-rc.3
-
-  '@deepseek-ai/dsh-storage-domain@0.2.2-rc.3':
-    resolution: {integrity: sha512-6kIAi2q8+8DrToCd2l04suZYHqT0qdanh0yuvR7z8X675YUPVjWmcg3HeY/HmJ55AsIPaqIQA3iX1qyoPJEPcQ==}
-    peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
-      '@deepseek-ai/dsh-storage': 0.2.2-rc.3
-
-  '@deepseek-ai/dsh-storage@0.2.2-rc.3':
-    resolution: {integrity: sha512-WeBp+PsprUeElLMOp94h88azvizUvmdMkST8nyVI3C6C7JrlOeyYLaQH2Bizvj6RCImwrSGsNGHaNw1IY31LgA==}
-    peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
 
   '@deepseek-ai/dsh-tool-todo@0.2.2-rc.3':
     resolution: {integrity: sha512-FTsDEHeV80UrUBci54S9LmF+0BDZkVIuVd6fH+x9Y7qkR18FHXiovBP/Ehcqrlll4H0gXbNK9TUIkFInADq06A==}
@@ -27542,25 +27520,25 @@ snapshots:
 
   '@asamuzakjp/nwsapi@2.3.9': {}
 
-  '@astra-lab-group/astra-dsh-a2a@0.1.0-alpha.2(@deepseek-ai/cordis@vendor+cordis)':
+  '@astra-lab-group/astra-dsh-a2a@0.1.0-alpha.3(@deepseek-ai/cordis@vendor+cordis)':
     dependencies:
-      '@astra-lab-group/astra-dsh-protocol-host': 0.1.0-alpha.2(@deepseek-ai/cordis@vendor+cordis)
-      '@astra-lab-group/astra-dsh-util-sexp': 0.1.0-alpha.2
+      '@astra-lab-group/astra-dsh-protocol-host': 0.1.0-alpha.3(@deepseek-ai/cordis@vendor+cordis)
+      '@astra-lab-group/astra-dsh-util-sexp': 0.1.0-alpha.3
     transitivePeerDependencies:
       - '@deepseek-ai/cordis'
 
   '@astra-lab-group/astra-dsh-access@0.1.0-alpha.3': {}
 
-  '@astra-lab-group/astra-dsh-acp@0.1.0-alpha.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-timeout@packages+util+timeout)(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)(zod@4.6.6)':
+  '@astra-lab-group/astra-dsh-acp@0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-timeout@packages+util+timeout)(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)(zod@4.6.6)':
     dependencies:
       '@agentclientprotocol/sdk': 1.4.0(zod@4.6.6)
-      '@astra-lab-group/astra-dsh-protocol-host': 0.1.0-alpha.2(@deepseek-ai/cordis@vendor+cordis)
+      '@astra-lab-group/astra-dsh-protocol-host': 0.1.0-alpha.3(@deepseek-ai/cordis@vendor+cordis)
+      '@astra-lab-group/astra-dsh-session': 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/dsh-agent': link:packages/core/agent
       '@deepseek-ai/dsh-session-persistence': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-timeout@packages+util+timeout)
       '@deepseek-ai/dsh-util-crypto': link:packages/util/crypto
       '@deepseek-ai/schemastery': link:vendor/schemastery
-      astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
       ws: 8.21.3
     transitivePeerDependencies:
       - '@deepseek-ai/dsh-brand'
@@ -27573,8 +27551,9 @@ snapshots:
 
   '@astra-lab-group/astra-dsh-approval@0.1.0-alpha.2': {}
 
-  '@astra-lab-group/astra-dsh-compaction@0.1.0-alpha.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))':
+  '@astra-lab-group/astra-dsh-compaction@0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))':
     dependencies:
+      '@astra-lab-group/astra-dsh-session': 0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/dsh-agent': link:packages/core/agent
       '@deepseek-ai/dsh-commands': link:packages/interaction/commands
@@ -27586,7 +27565,6 @@ snapshots:
       '@deepseek-ai/dsh-tools': link:packages/core/tools
       '@deepseek-ai/dsh-util-values': link:packages/util/values
       '@deepseek-ai/schemastery': link:vendor/schemastery
-      astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
 
   '@astra-lab-group/astra-dsh-constellation@0.1.0-alpha.5':
     dependencies:
@@ -27595,23 +27573,19 @@ snapshots:
 
   '@astra-lab-group/astra-dsh-credentials@0.1.0-alpha.11(@deepseek-ai/cordis@vendor+cordis)':
     dependencies:
-      '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+      '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/dsh-brand': link:packages/util/brand
       '@deepseek-ai/schemastery': link:vendor/schemastery
 
   '@astra-lab-group/astra-dsh-keyring@0.1.0-alpha.16(@deepseek-ai/cordis@vendor+cordis)':
     dependencies:
-      '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)
+      '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/dsh-brand': link:packages/util/brand
       '@deepseek-ai/schemastery': link:vendor/schemastery
 
   '@astra-lab-group/astra-dsh-memory@0.1.0-alpha.2': {}
-
-  '@astra-lab-group/astra-dsh-protocol-host@0.1.0-alpha.2(@deepseek-ai/cordis@vendor+cordis)':
-    dependencies:
-      '@deepseek-ai/cordis': link:vendor/cordis
 
   '@astra-lab-group/astra-dsh-protocol-host@0.1.0-alpha.3(@deepseek-ai/cordis@vendor+cordis)':
     dependencies:
@@ -27653,37 +27627,6 @@ snapshots:
       - '@deepseek-ai/dsh-llm'
       - '@deepseek-ai/dsh-session'
 
-  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(244d64f0c60f62f56850a2b32b34139b)':
-    dependencies:
-      '@deepseek-ai/cordis': link:vendor/cordis
-      '@deepseek-ai/dsh-brand': link:packages/util/brand
-      '@deepseek-ai/dsh-llm': link:packages/llm/llm
-      '@deepseek-ai/dsh-session-format-catalog': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)
-      '@deepseek-ai/dsh-session-projection': link:packages/session/session-projection
-      '@deepseek-ai/dsh-session-title': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)
-      '@deepseek-ai/dsh-tool-todo': link:packages/todo/tool-todo
-      astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
-    optionalDependencies:
-      '@deepseek-ai/dsh-session-projection-cache': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-storage-domain@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)))
-    transitivePeerDependencies:
-      - '@deepseek-ai/dsh-session'
-
-  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(3e04c57f2f76f3eb7584a0932e978005)':
-    dependencies:
-      '@deepseek-ai/cordis': link:vendor/cordis
-      '@deepseek-ai/dsh-brand': link:packages/util/brand
-      '@deepseek-ai/dsh-llm': link:packages/llm/llm
-      '@deepseek-ai/dsh-session-format-catalog': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)
-      '@deepseek-ai/dsh-session-projection': link:packages/session/session-projection
-      '@deepseek-ai/dsh-session-title': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)
-      '@deepseek-ai/dsh-tool-todo': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-tools@packages+core+tools)
-      astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
-    optionalDependencies:
-      '@deepseek-ai/dsh-session-persistence': link:packages/session/session-persistence
-      '@deepseek-ai/dsh-session-projection-cache': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-storage-domain@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)))
-    transitivePeerDependencies:
-      - '@deepseek-ai/dsh-session'
-
   '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(6e60ec61b3b2fe081ecc754276985285)':
     dependencies:
       '@deepseek-ai/cordis': link:vendor/cordis
@@ -27715,7 +27658,7 @@ snapshots:
     transitivePeerDependencies:
       - '@deepseek-ai/dsh-session'
 
-  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(c0925a0063b4f9c13d03780d4b8b703c)':
+  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-persistence@packages+session+session-persistence)(@deepseek-ai/dsh-session-title@packages+session+session-title)(@deepseek-ai/dsh-tool-todo@packages+todo+tool-todo)':
     dependencies:
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/dsh-brand': link:packages/util/brand
@@ -27727,23 +27670,34 @@ snapshots:
       astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
     optionalDependencies:
       '@deepseek-ai/dsh-session-persistence': link:packages/session/session-persistence
-      '@deepseek-ai/dsh-session-projection-cache': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-storage-domain@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)))
     transitivePeerDependencies:
       - '@deepseek-ai/dsh-session'
 
-  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(effde10884ca727ef19abbc6c4368889)':
+  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-title@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection))(@deepseek-ai/dsh-tool-todo@packages+todo+tool-todo)':
     dependencies:
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/dsh-brand': link:packages/util/brand
       '@deepseek-ai/dsh-llm': link:packages/llm/llm
       '@deepseek-ai/dsh-session-format-catalog': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)
       '@deepseek-ai/dsh-session-projection': link:packages/session/session-projection
-      '@deepseek-ai/dsh-session-title': link:packages/session/session-title
+      '@deepseek-ai/dsh-session-title': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)
+      '@deepseek-ai/dsh-tool-todo': link:packages/todo/tool-todo
+      astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
+    transitivePeerDependencies:
+      - '@deepseek-ai/dsh-session'
+
+  '@astra-lab-group/astra-dsh-session-query@0.1.0-alpha.4(f4ff75fdc3892179e9295e778b1ed375)':
+    dependencies:
+      '@deepseek-ai/cordis': link:vendor/cordis
+      '@deepseek-ai/dsh-brand': link:packages/util/brand
+      '@deepseek-ai/dsh-llm': link:packages/llm/llm
+      '@deepseek-ai/dsh-session-format-catalog': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)
+      '@deepseek-ai/dsh-session-projection': link:packages/session/session-projection
+      '@deepseek-ai/dsh-session-title': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)
       '@deepseek-ai/dsh-tool-todo': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-tools@packages+core+tools)
       astra-dsh-session: '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
     optionalDependencies:
       '@deepseek-ai/dsh-session-persistence': link:packages/session/session-persistence
-      '@deepseek-ai/dsh-session-projection-cache': 0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-storage-domain@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)))
     transitivePeerDependencies:
       - '@deepseek-ai/dsh-session'
 
@@ -27763,9 +27717,9 @@ snapshots:
 
   '@astra-lab-group/astra-dsh-util-sexp@0.1.0-alpha.3': {}
 
-  '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.7(@deepseek-ai/cordis@vendor+cordis)':
+  '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.8(@deepseek-ai/cordis@vendor+cordis)':
     dependencies:
-      '@astra-lab-group/astra-dsh-util-sexp': 0.1.0-alpha.2
+      '@astra-lab-group/astra-dsh-util-sexp': 0.1.0-alpha.3
       '@deepseek-ai/cordis': link:vendor/cordis
       '@deepseek-ai/schemastery': link:vendor/schemastery
 
@@ -28342,17 +28296,6 @@ snapshots:
       '@deepseek-ai/dsh-timeout': link:packages/util/timeout
       '@deepseek-ai/dsh-util-values': link:packages/util/values
 
-  '@deepseek-ai/dsh-session-projection-cache@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-storage-domain@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)))':
-    dependencies:
-      '@deepseek-ai/cordis': link:vendor/cordis
-      '@deepseek-ai/dsh-session': '@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query)'
-      '@deepseek-ai/dsh-session-projection': link:packages/session/session-projection
-      '@deepseek-ai/dsh-storage-domain': 0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis))
-      '@deepseek-ai/dsh-util-values': link:packages/util/values
-      '@deepseek-ai/schemastery': link:vendor/schemastery
-      zod: 4.6.6
-    optional: true
-
   '@deepseek-ai/dsh-session-title@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-brand@packages+util+brand)(@deepseek-ai/dsh-llm@packages+llm+llm)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)':
     dependencies:
       '@deepseek-ai/cordis': link:vendor/cordis
@@ -28364,19 +28307,6 @@ snapshots:
       '@deepseek-ai/dsh-util-values': link:packages/util/values
       '@deepseek-ai/schemastery': link:vendor/schemastery
       zod: 4.6.6
-
-  '@deepseek-ai/dsh-storage-domain@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis))':
-    dependencies:
-      '@deepseek-ai/cordis': link:vendor/cordis
-      '@deepseek-ai/dsh-storage': 0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)
-      '@deepseek-ai/schemastery': link:vendor/schemastery
-      zod: 4.6.6
-    optional: true
-
-  '@deepseek-ai/dsh-storage@0.2.2-rc.3(@deepseek-ai/cordis@vendor+cordis)':
-    dependencies:
-      '@deepseek-ai/cordis': link:vendor/cordis
-    optional: true
 
   '@deepseek-ai/dsh-tool-todo@0.2.2-rc.3(@astra-lab-group/astra-dsh-session@0.1.0-alpha.9(@deepseek-ai/dsh-tool-session-query@packages+experimental+tool-session-query))(@deepseek-ai/cordis@vendor+cordis)(@deepseek-ai/dsh-agent@packages+core+agent)(@deepseek-ai/dsh-session-projection@packages+session+session-projection)(@deepseek-ai/dsh-tools@packages+core+tools)':
     dependencies:
