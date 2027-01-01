@@ -311,7 +311,7 @@
     "@deepseek-ai/dsh-experimental-forge-github": "workspace:*",
     "@deepseek-ai/dsh-experimental-forge-session": "workspace:*",
     "@deepseek-ai/dsh-action-cards": "workspace:*",
-    "@astra-lab-group/astra-dsh-session": "0.1.0-alpha.8",
+    "@astra-lab-group/astra-dsh-session": "0.1.0-alpha.9",
     "@astra-lab-group/astra-dsh-session-query": "0.1.0-alpha.4",
     "@astra-lab-group/astra-dsh-credentials": "0.1.0-alpha.11",
     "@astra-lab-group/astra-dsh-vault": "0.1.0-alpha.7",

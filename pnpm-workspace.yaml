@@ -22,11 +22,11 @@ overrides:
   '@deepseek-ai/dsh-error': 'link:packages/util/error'
   '@deepseek-ai/cordis': 'link:vendor/cordis'
   '@deepseek-ai/dsh-scope': 'link:packages/core/scope'
-  '@deepseek-ai/dsh-session': 'npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.8'
-  '@astra-lab-group/astra-dsh-session': 0.1.0-alpha.8
+  '@deepseek-ai/dsh-session': 'npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.9'
+  '@astra-lab-group/astra-dsh-session': 0.1.0-alpha.9
   # The old unscoped name, still declared by packages published before the rename.
   # Aliased to the scoped package so one Session type lands in the tree, not two.
-  astra-dsh-session: npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.8
+  astra-dsh-session: npm:@astra-lab-group/astra-dsh-session@0.1.0-alpha.9
   '@astra-lab-group/astra-dsh-session-query': 0.1.0-alpha.4
   '@astra-lab-group/astra-dsh-credentials': 0.1.0-alpha.11
   '@astra-lab-group/astra-dsh-vault': 0.1.0-alpha.7
